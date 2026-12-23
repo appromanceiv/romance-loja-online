@@ -1044,35 +1044,6 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
-    "id": "bermuda-euro-prime",
-    "name": "Bermuda Euro Prime",
-    "reference": "72784",
-    "category": "Masculino",
-    "description": "",
-    "price": null,
-    "image": "assets/products/bermuda-euro-prime/72784_1.svg",
-    "availableSizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ],
-    "maxQtyBySize": {
-      "P": 4,
-      "M": 5,
-      "G": 5,
-      "GG": 4
-    },
-    "colors": [],
-    "images": [
-      "assets/products/bermuda-euro-prime/72784_1.svg",
-      "assets/products/bermuda-euro-prime/72784_2.svg",
-      "assets/products/bermuda-euro-prime/72784_3.svg"
-    ],
-    "active": true,
-    "inactiveReason": ""
-  },
-  {
     "id": "camiseta-masculina-euro-clean",
     "name": "Camiseta Masculina Euro Clean",
     "reference": "",
