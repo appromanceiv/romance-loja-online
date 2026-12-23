@@ -23,6 +23,19 @@ function saveCart() {
   localStorage.setItem("romance-cart", JSON.stringify(cart));
   renderCart();
 }
+function showToast(message) {
+  let toast = document.querySelector("#toast");
+  if (!toast) {
+    toast = document.createElement("div");
+    toast.id = "toast";
+    toast.className = "toast";
+    document.body.appendChild(toast);
+  }
+  toast.textContent = message;
+  toast.classList.add("show");
+  clearTimeout(showToast.timer);
+  showToast.timer = setTimeout(() => toast.classList.remove("show"), 2600);
+}
 function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>'"]/g, char => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;"
@@ -108,7 +121,7 @@ function openProduct(id) {
           <h2>${escapeHtml(product.name)}</h2>
           <p>Ref.: ${escapeHtml(product.reference || "-")} • ${escapeHtml(product.category || "")}</p>
         </div>
-        <p>${escapeHtml(product.description || "Escolha as quantidades por tamanho. A cor pode ser combinada pelo WhatsApp.")}</p>
+        <p>${escapeHtml(product.description || "Escolha as quantidades por tamanho.")}</p>
         <div class="size-picker" aria-label="Quantidades por tamanho">
           <strong>Tamanhos e quantidades</strong>
           ${sizes.map(size => `
@@ -121,9 +134,6 @@ function openProduct(id) {
               </div>
             </div>`).join("")}
         </div>
-        <label class="color-picker">Cor
-          <select id="detailColor">${options(product.colors, "Combinar pelo WhatsApp")}</select>
-        </label>
         <button class="want-button" id="addToCart" type="button">QUERO! Adicionar à sacola</button>
         <p class="hint" id="detailHint">Use + e − para escolher quantas peças de cada tamanho.</p>
       </div>
@@ -151,14 +161,13 @@ function openProduct(id) {
       document.querySelector("#detailHint").textContent = "Escolha pelo menos uma peça usando o botão + em um tamanho.";
       return;
     }
-    const color = document.querySelector("#detailColor").value;
-    selected.forEach(([size, qty]) => addToCart(product, { size, color, qty }));
+    selected.forEach(([size, qty]) => addToCart(product, { size, qty }));
     dialog.close();
-    openCart();
+    showToast("Adicionado à sacola. Continue escolhendo.");
   });
 }
 function addToCart(product, selection) {
-  const key = [product.id, selection.size, selection.color].join("|");
+  const key = [product.id, selection.size].join("|");
   const existing = cart.find(item => item.key === key);
   if (existing) existing.qty += selection.qty;
   else cart.push({ key, productId: product.id, ...selection });
@@ -174,27 +183,33 @@ function renderCart() {
   document.querySelector("#cartCount").textContent = count;
   document.querySelector("#floatingCount").textContent = count;
   cartEmpty.hidden = detailed.length > 0;
-  cartItems.innerHTML = detailed.map(item => `
+  const grouped = new Map();
+  detailed.forEach(item => {
+    if (!grouped.has(item.productId)) grouped.set(item.productId, { product: item.product, sizes: [] });
+    grouped.get(item.productId).sizes.push(item);
+  });
+  cartItems.innerHTML = [...grouped.values()].map(group => `
     <article class="cart-item">
-      <img src="${escapeHtml(item.product.image)}" alt="">
+      <img src="${escapeHtml(group.product.image)}" alt="">
       <div>
-        <h3>${escapeHtml(item.product.name)}</h3>
-        <p>Ref.: ${escapeHtml(item.product.reference || "-")}<br>
-        Tamanho: ${escapeHtml(item.size === "U" ? "Tamanho único" : item.size || "combinar")} • Cor: ${escapeHtml(item.color || "combinar")}<br>
-        Quantidade: ${item.qty}</p>
+        <h3>${escapeHtml(group.product.name)}</h3>
+        <p>Ref.: ${escapeHtml(group.product.reference || "-")}</p>
+        <ul class="cart-sizes">
+          ${group.sizes.map(item => `<li><strong>${escapeHtml(item.size === "U" ? "Tamanho único" : item.size)}</strong><span>${item.qty} ${item.qty === 1 ? "peça" : "peças"}</span></li>`).join("")}
+        </ul>
       </div>
-      <button class="remove" type="button" data-remove="${escapeHtml(item.key)}">Remover</button>
+      <button class="remove" type="button" data-remove-product="${escapeHtml(group.product.id)}">Remover</button>
     </article>`).join("");
-  cartItems.querySelectorAll("[data-remove]").forEach(button => {
+  cartItems.querySelectorAll("[data-remove-product]").forEach(button => {
     button.addEventListener("click", () => {
-      cart = cart.filter(item => item.key !== button.dataset.remove);
+      cart = cart.filter(item => item.productId !== button.dataset.removeProduct);
       saveCart();
     });
   });
   const hasWhatsapp = Boolean(String(config.whatsappNumber || "").replace(/\D/g, ""));
   document.querySelector("#sendWhatsapp").disabled = !detailed.length || !hasWhatsapp;
   document.querySelector("#whatsappHint").textContent = hasWhatsapp
-    ? "Cores e disponibilidade são confirmadas na conversa."
+    ? "Disponibilidade é confirmada na conversa."
     : "Protótipo: falta cadastrar o número de WhatsApp em data/config.js.";
 }
 function openCart() {
@@ -208,22 +223,25 @@ function closeCart() {
   scrim.hidden = true;
 }
 function orderMessage() {
-  const name = document.querySelector("#customerName").value.trim();
-  const city = document.querySelector("#customerCity").value.trim();
   const notes = document.querySelector("#customerNotes").value.trim();
-  const lines = [
-    `Olá! Sou consultora Romance e quero montar minha sacola com estas peças:`,
-    ""
-  ];
-  cartDetailed().forEach((item, index) => {
-    lines.push(`${index + 1}. ${item.product.name} (Ref.: ${item.product.reference || "-"})`);
-    lines.push(`   Tamanho: ${item.size === "U" ? "Tamanho único" : item.size || "combinar"} | Cor: ${item.color || "combinar"} | Qtd.: ${item.qty}`);
+  const grouped = new Map();
+  cartDetailed().forEach(item => {
+    if (!grouped.has(item.productId)) grouped.set(item.productId, { product: item.product, sizes: [] });
+    grouped.get(item.productId).sizes.push(item);
   });
+  const lines = ["Olá! Sou consultora Romance e quero montar minha sacola com estas peças:", ""];
+  [...grouped.values()].forEach((group, index) => {
+    lines.push(`${index + 1}. ${group.product.name} (Ref.: ${group.product.reference || "-"})`);
+    group.sizes.forEach(item => {
+      lines.push(`   ${item.size === "U" ? "Tamanho único" : item.size}: ${item.qty} ${item.qty === 1 ? "peça" : "peças"}`);
+    });
+  });
+  if (notes) {
+    lines.push("");
+    lines.push(`Observações: ${notes}`);
+  }
   lines.push("");
-  if (name) lines.push(`Nome: ${name}`);
-  if (city) lines.push(`Cidade: ${city}`);
-  if (notes) lines.push(`Observações: ${notes}`);
-  lines.push("Pode me confirmar disponibilidade e cores?");
+  lines.push("Pode me confirmar a disponibilidade?");
   return lines.join("\n");
 }
 

@@ -227,3 +227,14 @@ body { overscroll-behavior-y: none; }
 @media (max-width: 700px) {
   .dialog { width: 100%; }
 }
+
+.cart-sizes { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 5px; }
+.cart-sizes li { display: flex; justify-content: space-between; gap: 16px; color: var(--muted); font-size: .92rem; }
+.cart-sizes strong { color: var(--ink); }
+.toast {
+  position: fixed; left: 50%; bottom: calc(82px + env(safe-area-inset-bottom)); z-index: 30;
+  transform: translate(-50%, 16px); opacity: 0; pointer-events: none;
+  background: #171717; color: white; border-radius: 999px; padding: 12px 18px;
+  font-weight: 800; box-shadow: var(--shadow); transition: .25s ease; white-space: nowrap;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
