@@ -79,7 +79,7 @@ function renderProducts() {
         <h3>${escapeHtml(product.name)}</h3>
         <p class="ref">Ref.: ${escapeHtml(product.reference || "-")}</p>
         <button class="details-link" type="button" data-details="${escapeHtml(product.id)}">Ver detalhes ›</button>
-        <button class="want-button" type="button" data-want="${escapeHtml(product.id)}">QUERO!</button>
+        <button class="want-button" type="button" data-want="${escapeHtml(product.id)}">${cart.filter(item => item.productId === product.id).reduce((sum,item)=>sum+item.qty,0) ? `Na sacola: ${cart.filter(item => item.productId === product.id).reduce((sum,item)=>sum+item.qty,0)}` : "QUERO!"}</button>
       </div>
     </article>`).join("");
   grid.querySelectorAll("[data-details]").forEach(button =>
