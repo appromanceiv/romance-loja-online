@@ -268,3 +268,15 @@ main { padding-bottom: 42px; }
   h1 { font-size: clamp(1.35rem, 6.2vw, 1.9rem); }
   .cart-button { right: 10px; width: 54px; height: 54px; }
 }
+
+@media (max-width: 700px) {
+  .hero { padding: 16px 14px; }
+  .hero__brand { flex-direction: row; text-align: left; gap: 14px; justify-content: flex-start; }
+  .avatar { width: 96px; height: 96px; flex: 0 0 96px; }
+  .eyebrow { font-size: clamp(.62rem, 2.85vw, .86rem); letter-spacing: .06em; }
+  h1 { font-size: clamp(1.15rem, 5.2vw, 1.65rem); }
+}
+@media (max-width: 380px) {
+  .avatar { width: 84px; height: 84px; flex-basis: 84px; }
+  .hero__brand { gap: 11px; }
+}
