@@ -88,7 +88,7 @@ window.PRODUCTS = [
     "category": "Blusas e camisetas",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-verde.svg",
+    "image": "assets/placeholder-rosa.svg",
     "availableSizes": [
       "P",
       "M",
@@ -462,7 +462,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-verde.svg",
+    "image": "assets/placeholder-azul.svg",
     "availableSizes": [
       "P",
       "M",
@@ -568,7 +568,7 @@ window.PRODUCTS = [
     "category": "Conjuntos",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-verde.svg",
+    "image": "assets/placeholder-rosa.svg",
     "availableSizes": [
       "P",
       "M",
@@ -590,7 +590,7 @@ window.PRODUCTS = [
     "category": "Conjuntos",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-rosa.svg",
+    "image": "assets/placeholder-roxo.svg",
     "availableSizes": [
       "M",
       "G"
@@ -716,7 +716,7 @@ window.PRODUCTS = [
     "category": "Dormir",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-roxo.svg",
+    "image": "assets/placeholder-verde.svg",
     "availableSizes": [
       "P",
       "M",
@@ -793,7 +793,7 @@ window.PRODUCTS = [
     "category": "Leggings",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-rosa.svg",
+    "image": "assets/placeholder-roxo.svg",
     "availableSizes": [
       "M",
       "G"
@@ -943,7 +943,7 @@ window.PRODUCTS = [
     "category": "Leggings",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-azul.svg",
+    "image": "assets/placeholder-rosa.svg",
     "availableSizes": [
       "M",
       "G"
@@ -1079,7 +1079,7 @@ window.PRODUCTS = [
     "category": "Masculino",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-roxo.svg",
+    "image": "assets/placeholder-rosa.svg",
     "availableSizes": [
       "P",
       "M",
@@ -1170,7 +1170,7 @@ window.PRODUCTS = [
     "category": "Meias",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-azul.svg",
+    "image": "assets/placeholder-verde.svg",
     "availableSizes": [
       "P"
     ],
@@ -1213,7 +1213,7 @@ window.PRODUCTS = [
     "category": "Meias",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-roxo.svg",
+    "image": "assets/placeholder-rosa.svg",
     "availableSizes": [
       "U"
     ],
@@ -1252,7 +1252,7 @@ window.PRODUCTS = [
     "category": "Modeladores",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-verde.svg",
+    "image": "assets/placeholder-azul.svg",
     "availableSizes": [
       "M",
       "G"
@@ -1272,7 +1272,7 @@ window.PRODUCTS = [
     "category": "Modeladores",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-rosa.svg",
+    "image": "assets/placeholder-verde.svg",
     "availableSizes": [
       "G"
     ],
