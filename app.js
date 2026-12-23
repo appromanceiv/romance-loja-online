@@ -121,7 +121,7 @@ function openProduct(id) {
           <h2>${escapeHtml(product.name)}</h2>
           <p>Ref.: ${escapeHtml(product.reference || "-")} • ${escapeHtml(product.category || "")}</p>
         </div>
-        <p>${escapeHtml(product.description || "Escolha as quantidades por tamanho.")}</p>
+        ${product.description ? `<p>${escapeHtml(product.description)}</p>` : ""}
         <div class="size-picker" aria-label="Quantidades por tamanho">
           <strong>Tamanhos e quantidades</strong>
           ${sizes.map(size => `

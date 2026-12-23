@@ -88,7 +88,7 @@ def main() -> None:
                     "name": name,
                     "reference": "",
                     "category": category(name),
-                    "description": "Consulte cores e detalhes pelo WhatsApp.",
+                    "description": "",
                     "price": None,
                     "image": PLACEHOLDERS[len(combined) % len(PLACEHOLDERS)],
                     "availableSizes": [],

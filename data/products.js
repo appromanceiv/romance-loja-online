@@ -6,7 +6,7 @@ window.PRODUCTS = [
     "name": "Blusa das Avessas",
     "reference": "",
     "category": "Blusas e camisetas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-roxo.svg",
     "availableSizes": [
@@ -26,7 +26,7 @@ window.PRODUCTS = [
     "name": "Blusa Jamile",
     "reference": "",
     "category": "Blusas e camisetas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-azul.svg",
     "availableSizes": [
@@ -48,7 +48,7 @@ window.PRODUCTS = [
     "name": "Blusa Valentini",
     "reference": "",
     "category": "Blusas e camisetas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-roxo.svg",
     "availableSizes": [
@@ -72,7 +72,7 @@ window.PRODUCTS = [
     "name": "Blusa Visco Flora",
     "reference": "",
     "category": "Blusas e camisetas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-verde.svg",
     "availableSizes": [
@@ -96,7 +96,7 @@ window.PRODUCTS = [
     "name": "Camiseta Euro Prime",
     "reference": "72783",
     "category": "Blusas e camisetas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/camiseta-euro-prime/72783_1.svg",
     "availableSizes": [
@@ -125,7 +125,7 @@ window.PRODUCTS = [
     "name": "Camiseta sport Mi Masc Bulmer",
     "reference": "",
     "category": "Blusas e camisetas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-roxo.svg",
     "availableSizes": [
@@ -149,7 +149,7 @@ window.PRODUCTS = [
     "name": "Calcinha Clássica Sem Costura",
     "reference": "",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-roxo.svg",
     "availableSizes": [
@@ -169,7 +169,7 @@ window.PRODUCTS = [
     "name": "Calcinha Redutora Slim Sem Costura",
     "reference": "91272",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/calcinha-redutora-slim-sem-costura/91272_1.svg",
     "availableSizes": [
@@ -198,7 +198,7 @@ window.PRODUCTS = [
     "name": "Calcola Abigail",
     "reference": "91419",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?91419_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -226,7 +226,7 @@ window.PRODUCTS = [
     "name": "Tanga Canelado Vega",
     "reference": "91515",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/tanga-canelado-vega/91515_1.svg",
     "availableSizes": [
@@ -253,7 +253,7 @@ window.PRODUCTS = [
     "name": "Tanga Fio Duplo Brasileirinha",
     "reference": "90501",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?90501_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -291,7 +291,7 @@ window.PRODUCTS = [
     "name": "Tanga Fio Duplo Brisa",
     "reference": "",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-rosa.svg",
     "availableSizes": [
@@ -315,7 +315,7 @@ window.PRODUCTS = [
     "name": "Tanga Fio Duplo Kika",
     "reference": "91364",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/tanga-fio-duplo-kika/91364_1.svg",
     "availableSizes": [
@@ -342,7 +342,7 @@ window.PRODUCTS = [
     "name": "Tanga Fio Duplo Liberty",
     "reference": "90940",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/tanga-fio-duplo-liberty/90940_1.svg",
     "availableSizes": [
@@ -368,7 +368,7 @@ window.PRODUCTS = [
     "name": "Tanga Fio Duplo Liz",
     "reference": "",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-verde.svg",
     "availableSizes": [
@@ -392,7 +392,7 @@ window.PRODUCTS = [
     "name": "Tanga Fio Duplo Poesia",
     "reference": "91426",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/tanga-fio-duplo-poesia/91426_1.svg",
     "availableSizes": [
@@ -422,7 +422,7 @@ window.PRODUCTS = [
     "name": "Tanga Fio Evidence",
     "reference": "",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-verde.svg",
     "availableSizes": [
@@ -446,7 +446,7 @@ window.PRODUCTS = [
     "name": "Tanga Sexy Milene",
     "reference": "91521",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/tanga-sexy-milene/91521_1.svg",
     "availableSizes": [
@@ -469,7 +469,7 @@ window.PRODUCTS = [
     "name": "Tanga Short Lila",
     "reference": "91381",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?91381_02.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -499,7 +499,7 @@ window.PRODUCTS = [
     "name": "Tangao Kaila",
     "reference": "91309",
     "category": "Calcinhas",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/tangao-kaila/91309_1.svg",
     "availableSizes": [
@@ -528,7 +528,7 @@ window.PRODUCTS = [
     "name": "Conjunto Canelado Fio Duplo Giulia",
     "reference": "",
     "category": "Conjuntos",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-verde.svg",
     "availableSizes": [
@@ -550,7 +550,7 @@ window.PRODUCTS = [
     "name": "Conjunto Fio duplo beatriz",
     "reference": "",
     "category": "Conjuntos",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-rosa.svg",
     "availableSizes": [
@@ -570,7 +570,7 @@ window.PRODUCTS = [
     "name": "Conjunto Fio Duplo Gaia",
     "reference": "",
     "category": "Conjuntos",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-azul.svg",
     "availableSizes": [
@@ -592,7 +592,7 @@ window.PRODUCTS = [
     "name": "Conjunto Fio Duplo Yolanda",
     "reference": "20943",
     "category": "Conjuntos",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?20943_04.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -620,7 +620,7 @@ window.PRODUCTS = [
     "name": "Conjunto Fio Duplo Zoe",
     "reference": "20981",
     "category": "Conjuntos",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/conjunto-fio-duplo-zoe/20981_1.svg",
     "availableSizes": [
@@ -647,7 +647,7 @@ window.PRODUCTS = [
     "name": "Pijama Coffe In Cup",
     "reference": "",
     "category": "Dormir",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-verde.svg",
     "availableSizes": [
@@ -671,7 +671,7 @@ window.PRODUCTS = [
     "name": "Pijama MC Paris",
     "reference": "",
     "category": "Dormir",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-roxo.svg",
     "availableSizes": [
@@ -695,7 +695,7 @@ window.PRODUCTS = [
     "name": "Short Doll Floripa",
     "reference": "55139",
     "category": "Dormir",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?55139_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -723,7 +723,7 @@ window.PRODUCTS = [
     "name": "Short Doll Nayara",
     "reference": "55423",
     "category": "Dormir",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?55423_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -748,7 +748,7 @@ window.PRODUCTS = [
     "name": "Calca Moletinho RMC",
     "reference": "",
     "category": "Leggings",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-rosa.svg",
     "availableSizes": [
@@ -768,7 +768,7 @@ window.PRODUCTS = [
     "name": "Calca Rmc Limited",
     "reference": "69024",
     "category": "Leggings",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/calca-rmc-limited/69024_1.svg",
     "availableSizes": [
@@ -793,7 +793,7 @@ window.PRODUCTS = [
     "name": "Calça Carol",
     "reference": "68330",
     "category": "Leggings",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/calca-carol/68330_1.svg",
     "availableSizes": [
@@ -821,7 +821,7 @@ window.PRODUCTS = [
     "name": "Legg Meia Cinta Com Bolso",
     "reference": "67164",
     "category": "Leggings",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/legg-meia-cinta-com-bolso/67164_1.svg",
     "availableSizes": [
@@ -847,7 +847,7 @@ window.PRODUCTS = [
     "name": "Legg Sul",
     "reference": "65754",
     "category": "Leggings",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/legg-sul/65754_1.svg",
     "availableSizes": [
@@ -878,7 +878,7 @@ window.PRODUCTS = [
     "name": "Legging Canelada Vom Bolso Jasmin",
     "reference": "",
     "category": "Leggings",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-verde.svg",
     "availableSizes": [
@@ -898,7 +898,7 @@ window.PRODUCTS = [
     "name": "Legging Elástico Romance",
     "reference": "",
     "category": "Leggings",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-azul.svg",
     "availableSizes": [
@@ -918,7 +918,7 @@ window.PRODUCTS = [
     "name": "Legging Meia Cinta",
     "reference": "66124",
     "category": "Leggings",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?66124_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -949,7 +949,7 @@ window.PRODUCTS = [
     "name": "Legging Sem Costura",
     "reference": "72086",
     "category": "Leggings",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?72086_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -980,7 +980,7 @@ window.PRODUCTS = [
     "name": "Legging Trancador Rmc",
     "reference": "72060",
     "category": "Leggings",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/legging-trancador-rmc/72060_1.svg",
     "availableSizes": [
@@ -1005,7 +1005,7 @@ window.PRODUCTS = [
     "name": "Bermuda Euro Prime",
     "reference": "72784",
     "category": "Masculino",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/bermuda-euro-prime/72784_1.svg",
     "availableSizes": [
@@ -1034,7 +1034,7 @@ window.PRODUCTS = [
     "name": "Camiseta Masculina Euro Clean",
     "reference": "",
     "category": "Masculino",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-roxo.svg",
     "availableSizes": [
@@ -1058,7 +1058,7 @@ window.PRODUCTS = [
     "name": "Cueca Boxer Euro Microfibra",
     "reference": "35100",
     "category": "Masculino",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?35100_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -1093,7 +1093,7 @@ window.PRODUCTS = [
     "name": "Cueca Boxer Sem Costura Euro Top",
     "reference": "35177",
     "category": "Masculino",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/cueca-boxer-sem-costura-euro-top/35177_1.svg",
     "availableSizes": [
@@ -1125,7 +1125,7 @@ window.PRODUCTS = [
     "name": "Kit Meia Sapatilha C/3",
     "reference": "",
     "category": "Meias",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-azul.svg",
     "availableSizes": [
@@ -1143,7 +1143,7 @@ window.PRODUCTS = [
     "name": "Kit Meia Sapatilha Feminina C/3",
     "reference": "45073",
     "category": "Meias",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/kit-meia-sapatilha-feminina-c-3/45073_1.svg",
     "availableSizes": [
@@ -1168,7 +1168,7 @@ window.PRODUCTS = [
     "name": "Meia Aeróbica x6",
     "reference": "",
     "category": "Meias",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-roxo.svg",
     "availableSizes": [
@@ -1186,7 +1186,7 @@ window.PRODUCTS = [
     "name": "Meia Compresion x12",
     "reference": "45101",
     "category": "Meias",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?45101_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -1207,7 +1207,7 @@ window.PRODUCTS = [
     "name": "Cinta Modeladora Alta Compressão",
     "reference": "",
     "category": "Modeladores",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-verde.svg",
     "availableSizes": [
@@ -1227,7 +1227,7 @@ window.PRODUCTS = [
     "name": "Cinta Modeladora Lolyta",
     "reference": "",
     "category": "Modeladores",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-rosa.svg",
     "availableSizes": [
@@ -1245,7 +1245,7 @@ window.PRODUCTS = [
     "name": "Short Aloa",
     "reference": "73101",
     "category": "Shorts e saias",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?73101_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -1272,7 +1272,7 @@ window.PRODUCTS = [
     "name": "Short New Zig Raquel",
     "reference": "72671",
     "category": "Shorts e saias",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?72671_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -1299,7 +1299,7 @@ window.PRODUCTS = [
     "name": "Short Saia Valentini",
     "reference": "73083",
     "category": "Shorts e saias",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?73083_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -1331,7 +1331,7 @@ window.PRODUCTS = [
     "name": "Sutia Reforçado Ione",
     "reference": "80552",
     "category": "Sutiãs e tops",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "https://fotosprodutos.romancemoda.com.br/acessar3?80552_1.jpg/BR/assinada_v2",
     "availableSizes": [
@@ -1358,7 +1358,7 @@ window.PRODUCTS = [
     "name": "Sutiã Juliana",
     "reference": "",
     "category": "Sutiãs e tops",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/placeholder-azul.svg",
     "availableSizes": [
@@ -1380,7 +1380,7 @@ window.PRODUCTS = [
     "name": "Top Daia",
     "reference": "68841",
     "category": "Sutiãs e tops",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/top-daia/68841_1.svg",
     "availableSizes": [
@@ -1411,7 +1411,7 @@ window.PRODUCTS = [
     "name": "Top Laser Grace",
     "reference": "68203",
     "category": "Sutiãs e tops",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/top-laser-grace/68203_1.svg",
     "availableSizes": [
@@ -1440,7 +1440,7 @@ window.PRODUCTS = [
     "name": "Top Reforçado Monara",
     "reference": "31060",
     "category": "Sutiãs e tops",
-    "description": "Consulte cores e detalhes pelo WhatsApp.",
+    "description": "",
     "price": null,
     "image": "assets/products/top-reforcado-monara/31060_1.svg",
     "availableSizes": [
