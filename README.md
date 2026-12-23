@@ -44,3 +44,10 @@ ESTOQUE_SPREADSHEET_ID=<id-da-planilha> python3 tools/sync_estoque.py
 ```
 
 O script combina as três abas, soma produtos repetidos por tamanho e gera `data/products.js` sem publicar a quantidade exata de estoque.
+
+## Administração do catálogo
+
+- Produtos sem foto real não aparecem para as consultoras.
+- Para desativar/reservar um produto, edite `data/product-status.json` e adicione o slug com `"active": false` e o motivo. Depois sincronize Estoque e publique novamente. Também é possível pedir ao Zero: “desativa [produto] porque está reservado”.
+- Para saber quais itens estão ocultos por falta de imagem ou desativados, gere o relatório privado com `python3 tools/catalog_report.py /caminho/relatorio.md`.
+- No detalhe do produto, as fotos funcionam como slide deslizável com o dedo e cada tamanho tem botões + e − para escolher quantidades diferentes do mesmo item.

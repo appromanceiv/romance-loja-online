@@ -17,7 +17,9 @@ window.PRODUCTS = [
       "M": 2,
       "G": 3
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "blusa-jamile",
@@ -37,7 +39,9 @@ window.PRODUCTS = [
       "G": 4,
       "GG": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "blusa-valentini",
@@ -59,7 +63,9 @@ window.PRODUCTS = [
       "G": 5,
       "GG": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "blusa-visco-flora",
@@ -81,7 +87,9 @@ window.PRODUCTS = [
       "G": 1,
       "GG": 3
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "camiseta-euro-prime",
@@ -108,7 +116,9 @@ window.PRODUCTS = [
       "assets/products/camiseta-euro-prime/72783_1.svg",
       "assets/products/camiseta-euro-prime/72783_2.svg",
       "assets/products/camiseta-euro-prime/72783_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "camiseta-sport-mi-masc-bulmer",
@@ -130,7 +140,9 @@ window.PRODUCTS = [
       "G": 5,
       "GG": 2
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "calcinha-classica-sem-costura",
@@ -148,7 +160,9 @@ window.PRODUCTS = [
       "G": 5,
       "GG": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "calcinha-redutora-slim-sem-costura",
@@ -175,7 +189,9 @@ window.PRODUCTS = [
       "assets/products/calcinha-redutora-slim-sem-costura/91272_3.svg",
       "assets/products/calcinha-redutora-slim-sem-costura/91272_4.svg",
       "assets/products/calcinha-redutora-slim-sem-costura/91272_5.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "calcola-abigail",
@@ -201,7 +217,9 @@ window.PRODUCTS = [
     "images": [
       "https://fotosprodutos.romancemoda.com.br/acessar3?91419_1.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?91419_2.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tanga-canelado-vega",
@@ -226,7 +244,9 @@ window.PRODUCTS = [
       "assets/products/tanga-canelado-vega/91515_1.svg",
       "assets/products/tanga-canelado-vega/91515_2.svg",
       "assets/products/tanga-canelado-vega/91515_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tanga-fio-duplo-brasileirinha",
@@ -262,7 +282,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?90501_7.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?90501_8.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?90501_9.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tanga-fio-duplo-brisa",
@@ -284,7 +306,9 @@ window.PRODUCTS = [
       "G": 5,
       "GG": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tanga-fio-duplo-kika",
@@ -309,7 +333,9 @@ window.PRODUCTS = [
       "assets/products/tanga-fio-duplo-kika/91364_1.svg",
       "assets/products/tanga-fio-duplo-kika/91364_2.svg",
       "assets/products/tanga-fio-duplo-kika/91364_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tanga-fio-duplo-liberty",
@@ -333,7 +359,9 @@ window.PRODUCTS = [
     "images": [
       "assets/products/tanga-fio-duplo-liberty/90940_1.svg",
       "assets/products/tanga-fio-duplo-liberty/90940_2.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tanga-fio-duplo-liz",
@@ -355,7 +383,9 @@ window.PRODUCTS = [
       "G": 5,
       "GG": 4
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tanga-fio-duplo-poesia",
@@ -383,7 +413,9 @@ window.PRODUCTS = [
       "assets/products/tanga-fio-duplo-poesia/91426_4.svg",
       "assets/products/tanga-fio-duplo-poesia/91426_5.svg",
       "assets/products/tanga-fio-duplo-poesia/91426_6.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tanga-fio-evidence",
@@ -405,7 +437,9 @@ window.PRODUCTS = [
       "G": 5,
       "GG": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tanga-sexy-milene",
@@ -426,7 +460,9 @@ window.PRODUCTS = [
       "assets/products/tanga-sexy-milene/91521_1.svg",
       "assets/products/tanga-sexy-milene/91521_2.svg",
       "assets/products/tanga-sexy-milene/91521_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tanga-short-lila",
@@ -454,7 +490,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?91381_04.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?91381_01.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?91381_03.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "tangao-kaila",
@@ -481,7 +519,9 @@ window.PRODUCTS = [
       "assets/products/tangao-kaila/91309_1.svg",
       "assets/products/tangao-kaila/91309_2.svg",
       "assets/products/tangao-kaila/91309_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "conjunto-canelado-fio-duplo-giulia",
@@ -501,7 +541,9 @@ window.PRODUCTS = [
       "M": 5,
       "G": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "conjunto-fio-duplo-beatriz",
@@ -519,7 +561,9 @@ window.PRODUCTS = [
       "M": 5,
       "G": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "conjunto-fio-duplo-gaia",
@@ -539,7 +583,9 @@ window.PRODUCTS = [
       "M": 5,
       "G": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "conjunto-fio-duplo-yolanda",
@@ -565,7 +611,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?20943_01.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?20943_03.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?20943_2.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "conjunto-fio-duplo-zoe",
@@ -590,7 +638,9 @@ window.PRODUCTS = [
       "assets/products/conjunto-fio-duplo-zoe/20981_1.svg",
       "assets/products/conjunto-fio-duplo-zoe/20981_2.svg",
       "assets/products/conjunto-fio-duplo-zoe/20981_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "pijama-coffe-in-cup",
@@ -612,7 +662,9 @@ window.PRODUCTS = [
       "G": 5,
       "GG": 3
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "pijama-mc-paris",
@@ -634,7 +686,9 @@ window.PRODUCTS = [
       "G": 5,
       "GG": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "short-doll-floripa",
@@ -660,7 +714,9 @@ window.PRODUCTS = [
     "images": [
       "https://fotosprodutos.romancemoda.com.br/acessar3?55139_1.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?55139_2.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "short-doll-nayara",
@@ -683,7 +739,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?55423_1.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?55423_2.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?55423_3.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "calca-moletinho-rmc",
@@ -701,7 +759,9 @@ window.PRODUCTS = [
       "M": 1,
       "G": 3
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "calca-rmc-limited",
@@ -724,7 +784,9 @@ window.PRODUCTS = [
       "assets/products/calca-rmc-limited/69024_1.svg",
       "assets/products/calca-rmc-limited/69024_2.svg",
       "assets/products/calca-rmc-limited/69024_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "calca-carol",
@@ -750,7 +812,9 @@ window.PRODUCTS = [
       "assets/products/calca-carol/68330_2.svg",
       "assets/products/calca-carol/68330_3.svg",
       "assets/products/calca-carol/68330_4.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "legg-meia-cinta-com-bolso",
@@ -774,7 +838,9 @@ window.PRODUCTS = [
       "assets/products/legg-meia-cinta-com-bolso/67164_2.svg",
       "assets/products/legg-meia-cinta-com-bolso/67164_3.svg",
       "assets/products/legg-meia-cinta-com-bolso/67164_4.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "legg-sul",
@@ -803,7 +869,9 @@ window.PRODUCTS = [
       "assets/products/legg-sul/65754_3.svg",
       "assets/products/legg-sul/65754_4.svg",
       "assets/products/legg-sul/65754_5.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "legging-canelada-vom-bolso-jasmin",
@@ -821,7 +889,9 @@ window.PRODUCTS = [
       "M": 1,
       "G": 1
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "legging-elastico-romance",
@@ -839,7 +909,9 @@ window.PRODUCTS = [
       "M": 5,
       "G": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "legging-meia-cinta",
@@ -868,7 +940,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?66124_5.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?66124_6.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?66124_7.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "legging-sem-costura",
@@ -897,7 +971,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?72086_3.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?72086_4.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?72086_5.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "legging-trancador-rmc",
@@ -920,7 +996,9 @@ window.PRODUCTS = [
       "assets/products/legging-trancador-rmc/72060_1.svg",
       "assets/products/legging-trancador-rmc/72060_2.svg",
       "assets/products/legging-trancador-rmc/72060_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "bermuda-euro-prime",
@@ -947,7 +1025,9 @@ window.PRODUCTS = [
       "assets/products/bermuda-euro-prime/72784_1.svg",
       "assets/products/bermuda-euro-prime/72784_2.svg",
       "assets/products/bermuda-euro-prime/72784_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "camiseta-masculina-euro-clean",
@@ -969,7 +1049,9 @@ window.PRODUCTS = [
       "G": 5,
       "GG": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "cueca-boxer-euro-microfibra",
@@ -1002,7 +1084,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?35100_7.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?35100_8.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?35100_9.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "cueca-boxer-sem-costura-euro-top",
@@ -1032,7 +1116,9 @@ window.PRODUCTS = [
       "assets/products/cueca-boxer-sem-costura-euro-top/35177_4.svg",
       "assets/products/cueca-boxer-sem-costura-euro-top/35177_5.svg",
       "assets/products/cueca-boxer-sem-costura-euro-top/35177_6.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "kit-meia-sapatilha-c-3",
@@ -1048,7 +1134,9 @@ window.PRODUCTS = [
     "maxQtyBySize": {
       "P": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "kit-meia-sapatilha-feminina-c-3",
@@ -1071,7 +1159,9 @@ window.PRODUCTS = [
       "assets/products/kit-meia-sapatilha-feminina-c-3/45073_3.svg",
       "assets/products/kit-meia-sapatilha-feminina-c-3/45073_4.svg",
       "assets/products/kit-meia-sapatilha-feminina-c-3/45073_5.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "meia-aerobica-x6",
@@ -1087,7 +1177,9 @@ window.PRODUCTS = [
     "maxQtyBySize": {
       "U": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "meia-compresion-x12",
@@ -1106,7 +1198,9 @@ window.PRODUCTS = [
     "colors": [],
     "images": [
       "https://fotosprodutos.romancemoda.com.br/acessar3?45101_1.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "cinta-modeladora-alta-compressao",
@@ -1124,7 +1218,9 @@ window.PRODUCTS = [
       "M": 1,
       "G": 1
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "cinta-modeladora-lolyta",
@@ -1140,7 +1236,9 @@ window.PRODUCTS = [
     "maxQtyBySize": {
       "G": 1
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "short-aloa",
@@ -1165,7 +1263,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?73101_1.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?73101_2.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?73101_3.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "short-new-zig-raquel",
@@ -1190,7 +1290,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?72671_3.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?72671_4.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?72671_5.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "short-saia-valentini",
@@ -1220,7 +1322,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?73083_4.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?73083_5.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?73083_6.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "sutia-reforcado-ione",
@@ -1245,7 +1349,9 @@ window.PRODUCTS = [
       "https://fotosprodutos.romancemoda.com.br/acessar3?80552_1.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?80552_2.jpg/BR/assinada_v2",
       "https://fotosprodutos.romancemoda.com.br/acessar3?80552_3.jpg/BR/assinada_v2"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "sutia-juliana",
@@ -1265,7 +1371,9 @@ window.PRODUCTS = [
       "G": 5,
       "GG": 5
     },
-    "colors": []
+    "colors": [],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "top-daia",
@@ -1294,7 +1402,9 @@ window.PRODUCTS = [
       "assets/products/top-daia/68841_3.svg",
       "assets/products/top-daia/68841_4.svg",
       "assets/products/top-daia/68841_5.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "top-laser-grace",
@@ -1321,7 +1431,9 @@ window.PRODUCTS = [
       "assets/products/top-laser-grace/68203_1.svg",
       "assets/products/top-laser-grace/68203_2.svg",
       "assets/products/top-laser-grace/68203_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   },
   {
     "id": "top-reforcado-monara",
@@ -1346,6 +1458,8 @@ window.PRODUCTS = [
       "assets/products/top-reforcado-monara/31060_1.svg",
       "assets/products/top-reforcado-monara/31060_2.svg",
       "assets/products/top-reforcado-monara/31060_3.svg"
-    ]
+    ],
+    "active": true,
+    "inactiveReason": ""
   }
 ];

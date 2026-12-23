@@ -1,0 +1,1 @@
+{"_instrucoes":"Para desativar/reservar um produto, adicione uma entrada com o slug do produto, active false e o motivo. Exemplo: \"bermuda-euro-prime\": {\"active\": false, \"reason\": \"Reservado para uma consultora\"}. Para reativar, remova a entrada ou mude active para true."}

@@ -105,6 +105,11 @@ def main() -> None:
                     qty = 0
                 product["_stock"][size] += qty
 
+    status_path = ROOT / "data" / "product-status.json"
+    product_status = {}
+    if status_path.exists():
+        product_status = json.loads(status_path.read_text(encoding="utf-8") or "{}")
+
     overrides_path = ROOT / "data" / "photo-overrides.json"
     photo_overrides = {}
     if overrides_path.exists():
@@ -123,6 +128,9 @@ def main() -> None:
             product["reference"] = override["reference"]
         if override.get("description"):
             product["description"] = override["description"]
+        status = product_status.get(product["id"], {})
+        product["active"] = status.get("active", True)
+        product["inactiveReason"] = status.get("reason", "") if not product["active"] else ""
         stock = product.pop("_stock")
         product["availableSizes"] = [size for size in SIZES if stock[size] > 0]
         product["maxQtyBySize"] = {

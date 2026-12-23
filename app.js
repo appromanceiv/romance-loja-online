@@ -28,8 +28,11 @@ function escapeHtml(value) {
     "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;"
   }[char]));
 }
+function visibleProducts() {
+  return products.filter(product => product.active !== false && (product.images?.length || (product.image && !product.image.includes("placeholder"))));
+}
 function categories() {
-  return ["Todas", ...new Set(products.map(product => product.category).filter(Boolean))];
+  return ["Todas", ...new Set(visibleProducts().map(product => product.category).filter(Boolean))];
 }
 function renderChips() {
   chips.innerHTML = categories().map(category => `
@@ -46,7 +49,7 @@ function renderChips() {
 }
 function filteredProducts() {
   const term = searchInput.value.trim().toLowerCase();
-  return products.filter(product => {
+  return visibleProducts().filter(product => {
     const categoryOk = activeCategory === "Todas" || product.category === activeCategory;
     const text = `${product.name} ${product.reference} ${product.category}`.toLowerCase();
     return categoryOk && (!term || text.includes(term));
@@ -86,51 +89,70 @@ function availableSizes(product) {
   return product.sizes || [];
 }
 function openProduct(id) {
-  const product = products.find(item => item.id === id);
+  const product = visibleProducts().find(item => item.id === id);
   if (!product) return;
+  const images = product.images?.length ? product.images : [product.image];
+  const sizes = availableSizes(product);
+  const quantities = Object.fromEntries(sizes.map(size => [size, 0]));
   dialogContent.innerHTML = `
     <article class="detail">
-      ${(product.images?.length ? product.images : [product.image]).map(src => `<img src="${escapeHtml(src)}" alt="${escapeHtml(product.name)}" loading="lazy">`).join("")}
+      <div class="carousel" aria-label="Fotos de ${escapeHtml(product.name)}">
+        <div class="carousel__track" id="carouselTrack">
+          ${images.map((src, index) => `<img src="${escapeHtml(src)}" alt="${escapeHtml(product.name)} — foto ${index + 1} de ${images.length}" loading="${index === 0 ? "eager" : "lazy"}">`).join("")}
+        </div>
+        ${images.length > 1 ? `<div class="carousel__counter" id="carouselCounter">1/${images.length}</div>
+        <div class="carousel__dots">${images.map((_, index) => `<span class="carousel__dot ${index === 0 ? "active" : ""}"></span>`).join("")}</div>` : ""}
+      </div>
       <div class="detail__body">
         <div>
           <h2>${escapeHtml(product.name)}</h2>
           <p>Ref.: ${escapeHtml(product.reference || "-")} • ${escapeHtml(product.category || "")}</p>
         </div>
-        <p>${escapeHtml(product.description || "Tamanhos e cores você combina comigo pelo WhatsApp.")}</p>
-        <div class="option-grid">
-          <label>Tamanho
-            <select id="detailSize" required>${options(availableSizes(product), "Escolher tamanho")}</select>
-          </label>
-          <label>Cor
-            <select id="detailColor">${options(product.colors, "Escolher")}</select>
-          </label>
-          <label>Quantidade
-            <select id="detailQty">${[1,2,3,4,5].map(n => `<option value="${n}">${n}</option>`).join("")}</select>
-          </label>
+        <p>${escapeHtml(product.description || "Escolha as quantidades por tamanho. A cor pode ser combinada pelo WhatsApp.")}</p>
+        <div class="size-picker" aria-label="Quantidades por tamanho">
+          <strong>Tamanhos e quantidades</strong>
+          ${sizes.map(size => `
+            <div class="size-row">
+              <span class="size-label">${escapeHtml(size === "U" ? "Tamanho único" : size)}</span>
+              <div class="stepper">
+                <button type="button" data-step="-1" data-size="${escapeHtml(size)}" aria-label="Diminuir tamanho ${escapeHtml(size)}">−</button>
+                <output id="qty-${escapeHtml(size)}">0</output>
+                <button type="button" data-step="1" data-size="${escapeHtml(size)}" aria-label="Aumentar tamanho ${escapeHtml(size)}">+</button>
+              </div>
+            </div>`).join("")}
         </div>
+        <label class="color-picker">Cor
+          <select id="detailColor">${options(product.colors, "Combinar pelo WhatsApp")}</select>
+        </label>
         <button class="want-button" id="addToCart" type="button">QUERO! Adicionar à sacola</button>
-        <p class="hint" id="detailHint">Escolha um tamanho para adicionar à sacola. A cor pode ser combinada pelo WhatsApp.</p>
+        <p class="hint" id="detailHint">Use + e − para escolher quantas peças de cada tamanho.</p>
       </div>
     </article>`;
   dialog.showModal();
-  document.querySelector("#addToCart").addEventListener("click", () => {
-    const size = document.querySelector("#detailSize").value;
-    const qty = Number(document.querySelector("#detailQty").value || 1);
-    const stock = product.maxQtyBySize?.[size] ?? product.stockBySize?.[size];
-    if (!size) {
-      document.querySelector("#detailHint").textContent = "Selecione um tamanho antes de adicionar à sacola.";
-      document.querySelector("#detailSize").focus();
-      return;
-    }
-    if (stock !== undefined && qty > Number(stock)) {
-      document.querySelector("#detailHint").textContent = "Essa quantidade não está disponível nesse tamanho. Escolha uma quantidade menor.";
-      return;
-    }
-    addToCart(product, {
-      size,
-      color: document.querySelector("#detailColor").value,
-      qty
+  const track = document.querySelector("#carouselTrack");
+  if (track && images.length > 1) {
+    track.addEventListener("scroll", () => {
+      const index = Math.min(images.length - 1, Math.max(0, Math.round(track.scrollLeft / track.clientWidth)));
+      document.querySelector("#carouselCounter").textContent = `${index + 1}/${images.length}`;
+      dialogContent.querySelectorAll(".carousel__dot").forEach((dot, i) => dot.classList.toggle("active", i === index));
+    }, { passive: true });
+  }
+  dialogContent.querySelectorAll("[data-step]").forEach(button => {
+    button.addEventListener("click", () => {
+      const size = button.dataset.size;
+      const max = Number(product.maxQtyBySize?.[size] ?? product.stockBySize?.[size] ?? 99);
+      quantities[size] = Math.min(max, Math.max(0, quantities[size] + Number(button.dataset.step)));
+      document.querySelector(`#qty-${CSS.escape(size)}`).textContent = quantities[size];
     });
+  });
+  document.querySelector("#addToCart").addEventListener("click", () => {
+    const selected = Object.entries(quantities).filter(([, qty]) => qty > 0);
+    if (!selected.length) {
+      document.querySelector("#detailHint").textContent = "Escolha pelo menos uma peça usando o botão + em um tamanho.";
+      return;
+    }
+    const color = document.querySelector("#detailColor").value;
+    selected.forEach(([size, qty]) => addToCart(product, { size, color, qty }));
     dialog.close();
     openCart();
   });
