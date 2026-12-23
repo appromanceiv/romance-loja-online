@@ -90,7 +90,7 @@ window.PRODUCTS = [
     "category": "Blusas e camisetas",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?72783_1.jpg/BR/assinada_v2",
+    "image": "assets/products/camiseta-euro-prime/72783_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -105,9 +105,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?72783_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?72783_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?72783_3.jpg/BR/assinada_v2"
+      "assets/products/camiseta-euro-prime/72783_1.svg",
+      "assets/products/camiseta-euro-prime/72783_2.svg",
+      "assets/products/camiseta-euro-prime/72783_3.svg"
     ]
   },
   {
@@ -157,7 +157,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?91272_1.jpg/BR/assinada_v2",
+    "image": "assets/products/calcinha-redutora-slim-sem-costura/91272_1.svg",
     "availableSizes": [
       "M",
       "G",
@@ -170,11 +170,11 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91272_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91272_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91272_3.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91272_4.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91272_5.jpg/BR/assinada_v2"
+      "assets/products/calcinha-redutora-slim-sem-costura/91272_1.svg",
+      "assets/products/calcinha-redutora-slim-sem-costura/91272_2.svg",
+      "assets/products/calcinha-redutora-slim-sem-costura/91272_3.svg",
+      "assets/products/calcinha-redutora-slim-sem-costura/91272_4.svg",
+      "assets/products/calcinha-redutora-slim-sem-costura/91272_5.svg"
     ]
   },
   {
@@ -210,7 +210,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?91515_1.jpg/BR/assinada_v2",
+    "image": "assets/products/tanga-canelado-vega/91515_1.svg",
     "availableSizes": [
       "M",
       "G",
@@ -223,9 +223,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91515_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91515_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91515_3.jpg/BR/assinada_v2"
+      "assets/products/tanga-canelado-vega/91515_1.svg",
+      "assets/products/tanga-canelado-vega/91515_2.svg",
+      "assets/products/tanga-canelado-vega/91515_3.svg"
     ]
   },
   {
@@ -293,7 +293,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?91364_1.jpg/BR/assinada_v2",
+    "image": "assets/products/tanga-fio-duplo-kika/91364_1.svg",
     "availableSizes": [
       "M",
       "G",
@@ -306,9 +306,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91364_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91364_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91364_3.jpg/BR/assinada_v2"
+      "assets/products/tanga-fio-duplo-kika/91364_1.svg",
+      "assets/products/tanga-fio-duplo-kika/91364_2.svg",
+      "assets/products/tanga-fio-duplo-kika/91364_3.svg"
     ]
   },
   {
@@ -318,7 +318,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?90940_1.jpg/BR/assinada_v2",
+    "image": "assets/products/tanga-fio-duplo-liberty/90940_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -331,8 +331,8 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?90940_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?90940_2.jpg/BR/assinada_v2"
+      "assets/products/tanga-fio-duplo-liberty/90940_1.svg",
+      "assets/products/tanga-fio-duplo-liberty/90940_2.svg"
     ]
   },
   {
@@ -364,7 +364,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?91426_1.jpg/BR/assinada_v2",
+    "image": "assets/products/tanga-fio-duplo-poesia/91426_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -377,12 +377,12 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91426_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91426_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91426_3.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91426_4.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91426_5.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91426_6.jpg/BR/assinada_v2"
+      "assets/products/tanga-fio-duplo-poesia/91426_1.svg",
+      "assets/products/tanga-fio-duplo-poesia/91426_2.svg",
+      "assets/products/tanga-fio-duplo-poesia/91426_3.svg",
+      "assets/products/tanga-fio-duplo-poesia/91426_4.svg",
+      "assets/products/tanga-fio-duplo-poesia/91426_5.svg",
+      "assets/products/tanga-fio-duplo-poesia/91426_6.svg"
     ]
   },
   {
@@ -414,7 +414,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?91521_1.jpg/BR/assinada_v2",
+    "image": "assets/products/tanga-sexy-milene/91521_1.svg",
     "availableSizes": [
       "U"
     ],
@@ -423,9 +423,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91521_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91521_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91521_3.jpg/BR/assinada_v2"
+      "assets/products/tanga-sexy-milene/91521_1.svg",
+      "assets/products/tanga-sexy-milene/91521_2.svg",
+      "assets/products/tanga-sexy-milene/91521_3.svg"
     ]
   },
   {
@@ -463,7 +463,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?91309_1.jpg/BR/assinada_v2",
+    "image": "assets/products/tangao-kaila/91309_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -478,9 +478,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91309_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91309_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?91309_3.jpg/BR/assinada_v2"
+      "assets/products/tangao-kaila/91309_1.svg",
+      "assets/products/tangao-kaila/91309_2.svg",
+      "assets/products/tangao-kaila/91309_3.svg"
     ]
   },
   {
@@ -574,7 +574,7 @@ window.PRODUCTS = [
     "category": "Conjuntos",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?20981_1.jpg/BR/assinada_v2",
+    "image": "assets/products/conjunto-fio-duplo-zoe/20981_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -587,9 +587,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?20981_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?20981_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?20981_3.jpg/BR/assinada_v2"
+      "assets/products/conjunto-fio-duplo-zoe/20981_1.svg",
+      "assets/products/conjunto-fio-duplo-zoe/20981_2.svg",
+      "assets/products/conjunto-fio-duplo-zoe/20981_3.svg"
     ]
   },
   {
@@ -710,7 +710,7 @@ window.PRODUCTS = [
     "category": "Leggings",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?69024_1.jpg/BR/assinada_v2",
+    "image": "assets/products/calca-rmc-limited/69024_1.svg",
     "availableSizes": [
       "M",
       "G"
@@ -721,9 +721,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?69024_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?69024_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?69024_3.jpg/BR/assinada_v2"
+      "assets/products/calca-rmc-limited/69024_1.svg",
+      "assets/products/calca-rmc-limited/69024_2.svg",
+      "assets/products/calca-rmc-limited/69024_3.svg"
     ]
   },
   {
@@ -733,7 +733,7 @@ window.PRODUCTS = [
     "category": "Leggings",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?68330_1.jpg/BR/assinada_v2",
+    "image": "assets/products/calca-carol/68330_1.svg",
     "availableSizes": [
       "M",
       "G",
@@ -746,10 +746,10 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68330_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68330_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68330_3.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68330_4.jpg/BR/assinada_v2"
+      "assets/products/calca-carol/68330_1.svg",
+      "assets/products/calca-carol/68330_2.svg",
+      "assets/products/calca-carol/68330_3.svg",
+      "assets/products/calca-carol/68330_4.svg"
     ]
   },
   {
@@ -759,7 +759,7 @@ window.PRODUCTS = [
     "category": "Leggings",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?67164_1.jpg/BR/assinada_v2",
+    "image": "assets/products/legg-meia-cinta-com-bolso/67164_1.svg",
     "availableSizes": [
       "M",
       "G"
@@ -770,10 +770,10 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?67164_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?67164_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?67164_3.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?67164_4.jpg/BR/assinada_v2"
+      "assets/products/legg-meia-cinta-com-bolso/67164_1.svg",
+      "assets/products/legg-meia-cinta-com-bolso/67164_2.svg",
+      "assets/products/legg-meia-cinta-com-bolso/67164_3.svg",
+      "assets/products/legg-meia-cinta-com-bolso/67164_4.svg"
     ]
   },
   {
@@ -783,7 +783,7 @@ window.PRODUCTS = [
     "category": "Leggings",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?65754_1.jpg/BR/assinada_v2",
+    "image": "assets/products/legg-sul/65754_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -798,11 +798,11 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?65754_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?65754_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?65754_3.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?65754_4.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?65754_5.jpg/BR/assinada_v2"
+      "assets/products/legg-sul/65754_1.svg",
+      "assets/products/legg-sul/65754_2.svg",
+      "assets/products/legg-sul/65754_3.svg",
+      "assets/products/legg-sul/65754_4.svg",
+      "assets/products/legg-sul/65754_5.svg"
     ]
   },
   {
@@ -906,7 +906,7 @@ window.PRODUCTS = [
     "category": "Leggings",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?72060_1.jpg/BR/assinada_v2",
+    "image": "assets/products/legging-trancador-rmc/72060_1.svg",
     "availableSizes": [
       "M",
       "G"
@@ -917,9 +917,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?72060_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?72060_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?72060_3.jpg/BR/assinada_v2"
+      "assets/products/legging-trancador-rmc/72060_1.svg",
+      "assets/products/legging-trancador-rmc/72060_2.svg",
+      "assets/products/legging-trancador-rmc/72060_3.svg"
     ]
   },
   {
@@ -929,7 +929,7 @@ window.PRODUCTS = [
     "category": "Masculino",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?72784_1.jpg/BR/assinada_v2",
+    "image": "assets/products/bermuda-euro-prime/72784_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -944,9 +944,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?72784_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?72784_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?72784_3.jpg/BR/assinada_v2"
+      "assets/products/bermuda-euro-prime/72784_1.svg",
+      "assets/products/bermuda-euro-prime/72784_2.svg",
+      "assets/products/bermuda-euro-prime/72784_3.svg"
     ]
   },
   {
@@ -1011,7 +1011,7 @@ window.PRODUCTS = [
     "category": "Masculino",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?35177_1.jpg/BR/assinada_v2",
+    "image": "assets/products/cueca-boxer-sem-costura-euro-top/35177_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -1026,12 +1026,12 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?35177_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?35177_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?35177_3.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?35177_4.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?35177_5.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?35177_6.jpg/BR/assinada_v2"
+      "assets/products/cueca-boxer-sem-costura-euro-top/35177_1.svg",
+      "assets/products/cueca-boxer-sem-costura-euro-top/35177_2.svg",
+      "assets/products/cueca-boxer-sem-costura-euro-top/35177_3.svg",
+      "assets/products/cueca-boxer-sem-costura-euro-top/35177_4.svg",
+      "assets/products/cueca-boxer-sem-costura-euro-top/35177_5.svg",
+      "assets/products/cueca-boxer-sem-costura-euro-top/35177_6.svg"
     ]
   },
   {
@@ -1057,7 +1057,7 @@ window.PRODUCTS = [
     "category": "Meias",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?45073_1.jpg/BR/assinada_v2",
+    "image": "assets/products/kit-meia-sapatilha-feminina-c-3/45073_1.svg",
     "availableSizes": [
       "EGG"
     ],
@@ -1066,11 +1066,11 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?45073_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?45073_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?45073_3.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?45073_4.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?45073_5.jpg/BR/assinada_v2"
+      "assets/products/kit-meia-sapatilha-feminina-c-3/45073_1.svg",
+      "assets/products/kit-meia-sapatilha-feminina-c-3/45073_2.svg",
+      "assets/products/kit-meia-sapatilha-feminina-c-3/45073_3.svg",
+      "assets/products/kit-meia-sapatilha-feminina-c-3/45073_4.svg",
+      "assets/products/kit-meia-sapatilha-feminina-c-3/45073_5.svg"
     ]
   },
   {
@@ -1274,7 +1274,7 @@ window.PRODUCTS = [
     "category": "Sutiãs e tops",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?68841_1.jpg/BR/assinada_v2",
+    "image": "assets/products/top-daia/68841_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -1289,11 +1289,11 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68841_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68841_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68841_3.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68841_4.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68841_5.jpg/BR/assinada_v2"
+      "assets/products/top-daia/68841_1.svg",
+      "assets/products/top-daia/68841_2.svg",
+      "assets/products/top-daia/68841_3.svg",
+      "assets/products/top-daia/68841_4.svg",
+      "assets/products/top-daia/68841_5.svg"
     ]
   },
   {
@@ -1303,7 +1303,7 @@ window.PRODUCTS = [
     "category": "Sutiãs e tops",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?68203_1.jpg/BR/assinada_v2",
+    "image": "assets/products/top-laser-grace/68203_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -1318,9 +1318,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68203_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68203_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?68203_3.jpg/BR/assinada_v2"
+      "assets/products/top-laser-grace/68203_1.svg",
+      "assets/products/top-laser-grace/68203_2.svg",
+      "assets/products/top-laser-grace/68203_3.svg"
     ]
   },
   {
@@ -1330,7 +1330,7 @@ window.PRODUCTS = [
     "category": "Sutiãs e tops",
     "description": "Consulte cores e detalhes pelo WhatsApp.",
     "price": null,
-    "image": "https://fotosprodutos.romancemoda.com.br/acessar3?31060_1.jpg/BR/assinada_v2",
+    "image": "assets/products/top-reforcado-monara/31060_1.svg",
     "availableSizes": [
       "M",
       "G",
@@ -1343,9 +1343,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "https://fotosprodutos.romancemoda.com.br/acessar3?31060_1.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?31060_2.jpg/BR/assinada_v2",
-      "https://fotosprodutos.romancemoda.com.br/acessar3?31060_3.jpg/BR/assinada_v2"
+      "assets/products/top-reforcado-monara/31060_1.svg",
+      "assets/products/top-reforcado-monara/31060_2.svg",
+      "assets/products/top-reforcado-monara/31060_3.svg"
     ]
   }
 ];
