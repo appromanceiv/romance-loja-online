@@ -74,7 +74,7 @@ function renderProducts() {
   emptyState.hidden = list.length > 0;
   grid.innerHTML = list.map(product => `
     <article class="card">
-      <button class="card__image" type="button" data-detail="${escapeHtml(product.id)}" aria-label="Ver ${escapeHtml(product.name)}"><img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" loading="lazy"></button>
+      <button class="card__image" type="button" data-details="${escapeHtml(product.id)}" aria-label="Ver ${escapeHtml(product.name)}"><img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" loading="lazy"></button>
       <div class="card__body">
         <h3>${escapeHtml(product.name)}</h3>
         <p class="ref">Ref.: ${escapeHtml(product.reference || "-")}</p>
@@ -180,8 +180,7 @@ function cartDetailed() {
 function renderCart() {
   const detailed = cartDetailed();
   const count = detailed.reduce((sum, item) => sum + item.qty, 0);
-  document.querySelector("#cartCount").textContent = count;
-  document.querySelector("#floatingCount").textContent = count;
+    document.querySelector("#floatingCount").textContent = count;
   cartEmpty.hidden = detailed.length > 0;
   const grouped = new Map();
   detailed.forEach(item => {
@@ -247,7 +246,6 @@ function orderMessage() {
 
 searchInput.addEventListener("input", renderProducts);
 document.querySelector("#closeDialog").addEventListener("click", () => dialog.close());
-document.querySelector("#openCart").addEventListener("click", openCart);
 document.querySelector("#floatingCart").addEventListener("click", openCart);
 document.querySelector("#closeCart").addEventListener("click", closeCart);
 scrim.addEventListener("click", closeCart);

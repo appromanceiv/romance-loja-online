@@ -6,7 +6,7 @@
   <meta name="description" content="Catálogo Romance para consultoras: escolha as peças da sua sacola e envie o pedido pelo WhatsApp.">
   <title>Loja Romance — Mary e Ibra</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261222-2356">
+  <link rel="stylesheet" href="styles.css?v=20261222-2358">
 </head>
 <body>
   <header class="hero">
@@ -17,9 +17,6 @@
         <h1>Catálogo para consultoras</h1>
       </div>
     </div>
-    <button class="cart-button" id="openCart" type="button" aria-label="Abrir sacola">
-      Sacola <span id="cartCount">0</span>
-    </button>
   </header>
 
   <main>
@@ -64,21 +61,21 @@
           <textarea id="customerNotes" rows="3" placeholder="Alguma preferência ou observação sobre o pedido?"></textarea>
         </label>
         <button class="whatsapp-button" id="sendWhatsapp" type="submit">Enviar pedido pelo WhatsApp</button>
-        <p class="hint" id="whatsappHint">Cores e disponibilidade são confirmadas na conversa.</p>
+        <p class="hint" id="whatsappHint">Disponibilidade é confirmada na conversa.</p>
       </form>
     </div>
   </aside>
   <div class="scrim" id="scrim" hidden></div>
 
-  <button class="floating-cart" id="floatingCart" type="button">Ver sacola • <span id="floatingCount">0</span></button>
+  <button class="floating-cart" id="floatingCart" type="button" aria-label="Abrir minha sacola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5h11l-1 11h-9l-1-11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 10V6.8a3 3 0 0 1 6 0V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><strong id="floatingCount">0</strong></button>
 
   <footer>
     <strong>Romance — Distribuidores Mary e Ibra</strong>
     <span>Atendimento pelo WhatsApp</span>
   </footer>
 
-  <script src="data/config.js?v=20261222-2356"></script>
-  <script src="data/products.js?v=20261222-2356"></script>
-  <script src="app.js?v=20261222-2356"></script>
+  <script src="data/config.js?v=20261222-2358"></script>
+  <script src="data/products.js?v=20261222-2358"></script>
+  <script src="app.js?v=20261222-2358"></script>
 </body>
 </html>
