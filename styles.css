@@ -216,3 +216,14 @@ body { overscroll-behavior-y: none; }
   .eyebrow { font-size: .78rem; }
   h1 { font-size: 1.5rem; }
 }
+
+/* Dialog carousel sizing and cleaner category scroll */
+.dialog { width: min(540px, calc(100% - 24px)); }
+.carousel { width: 100%; overflow: hidden; }
+.carousel__track { width: 100%; }
+.carousel__track img { flex-basis: 100%; max-width: 100%; }
+.chips { scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+@media (max-width: 700px) {
+  .dialog { width: 100%; }
+}
