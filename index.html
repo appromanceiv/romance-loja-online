@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo Romance para consultoras: escolha as peças da sua sacola e envie o pedido pelo WhatsApp.">
+  <title>Loja Romance — Mary e Ibra</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__brand">
+      <div class="avatar" aria-hidden="true">M&amp;I</div>
+      <div>
+        <p class="eyebrow">Romance • Distribuidores Mary e Ibra</p>
+        <h1>Monte sua sacola para revender</h1>
+        <p>Catálogo exclusivo para consultoras Romance. Escolha produto, tamanho e quantidade e envie seu pedido pelo WhatsApp.</p>
+      </div>
+    </div>
+    <button class="cart-button" id="openCart" type="button" aria-label="Abrir sacola">
+      Sacola <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="Buscar e filtrar produtos">
+      <label class="search">
+        <span>Buscar peça</span>
+        <input id="searchInput" type="search" placeholder="Ex.: legging, conjunto, cueca...">
+      </label>
+      <div class="chips" id="categoryChips" aria-label="Categorias"></div>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <h2>Todas as peças</h2>
+        <p id="resultCount"></p>
+      </div>
+      <div class="grid" id="productGrid"></div>
+      <p class="empty" id="emptyState" hidden>Nenhuma peça encontrada. Tente outra busca.</p>
+    </section>
+  </main>
+
+  <dialog id="productDialog" class="dialog">
+    <button class="icon-button dialog__close" id="closeDialog" type="button" aria-label="Fechar">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="Sua sacola">
+    <div class="drawer__panel">
+      <div class="drawer__header">
+        <div>
+          <p class="eyebrow">Seu pedido</p>
+          <h2>Minha sacola</h2>
+        </div>
+        <button class="icon-button" id="closeCart" type="button" aria-label="Fechar sacola">×</button>
+      </div>
+
+      <div id="cartItems" class="cart-items"></div>
+      <p class="empty" id="cartEmpty">Sua sacola está vazia. Toque em “QUERO!” em uma peça para começar.</p>
+
+      <form id="orderForm" class="order-form">
+        <label>Seu nome
+          <input id="customerName" autocomplete="name" placeholder="Como posso te chamar?">
+        </label>
+        <label>Sua cidade
+          <input id="customerCity" autocomplete="address-level2" placeholder="Ex.: Chapecó">
+        </label>
+        <label>Observações
+          <textarea id="customerNotes" rows="3" placeholder="Alguma preferência de cor, tamanho ou entrega?"></textarea>
+        </label>
+        <button class="whatsapp-button" id="sendWhatsapp" type="submit">Enviar pedido pelo WhatsApp</button>
+        <p class="hint" id="whatsappHint">Cores e disponibilidade são confirmadas na conversa.</p>
+      </form>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <button class="floating-cart" id="floatingCart" type="button">Ver sacola • <span id="floatingCount">0</span></button>
+
+  <footer>
+    <strong>Romance — Distribuidores Mary e Ibra</strong>
+    <span>Atendimento pelo WhatsApp</span>
+  </footer>
+
+  <script src="data/config.js"></script>
+  <script src="data/products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+const products = window.PRODUCTS || [];
+const config = window.STORE_CONFIG || {};
+const grid = document.querySelector("#productGrid");
+const chips = document.querySelector("#categoryChips");
+const searchInput = document.querySelector("#searchInput");
+const resultCount = document.querySelector("#resultCount");
+const emptyState = document.querySelector("#emptyState");
+const dialog = document.querySelector("#productDialog");
+const dialogContent = document.querySelector("#dialogContent");
+const drawer = document.querySelector("#cartDrawer");
+const scrim = document.querySelector("#scrim");
+const cartItems = document.querySelector("#cartItems");
+const cartEmpty = document.querySelector("#cartEmpty");
+
+let activeCategory = "Todas";
+let cart = loadCart();
+
+function loadCart() {
+  try { return JSON.parse(localStorage.getItem("romance-cart") || "[]"); }
+  catch { return []; }
+}
+function saveCart() {
+  localStorage.setItem("romance-cart", JSON.stringify(cart));
+  renderCart();
+}
+function escapeHtml(value) {
+  return String(value ?? "").replace(/[&<>'"]/g, char => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;"
+  }[char]));
+}
+function categories() {
+  return ["Todas", ...new Set(products.map(product => product.category).filter(Boolean))];
+}
+function renderChips() {
+  chips.innerHTML = categories().map(category => `
+    <button class="chip ${category === activeCategory ? "active" : ""}" type="button" data-category="${escapeHtml(category)}">
+      ${escapeHtml(category)}
+    </button>`).join("");
+  chips.querySelectorAll("[data-category]").forEach(button => {
+    button.addEventListener("click", () => {
+      activeCategory = button.dataset.category;
+      renderChips();
+      renderProducts();
+    });
+  });
+}
+function filteredProducts() {
+  const term = searchInput.value.trim().toLowerCase();
+  return products.filter(product => {
+    const categoryOk = activeCategory === "Todas" || product.category === activeCategory;
+    const text = `${product.name} ${product.reference} ${product.category}`.toLowerCase();
+    return categoryOk && (!term || text.includes(term));
+  });
+}
+function renderProducts() {
+  const list = filteredProducts();
+  resultCount.textContent = `${list.length} ${list.length === 1 ? "peça" : "peças"}`;
+  emptyState.hidden = list.length > 0;
+  grid.innerHTML = list.map(product => `
+    <article class="card">
+      <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" loading="lazy">
+      <div class="card__body">
+        <h3>${escapeHtml(product.name)}</h3>
+        <p class="ref">Ref.: ${escapeHtml(product.reference || "-")}</p>
+        <button class="details-link" type="button" data-details="${escapeHtml(product.id)}">Ver detalhes ›</button>
+        <button class="want-button" type="button" data-want="${escapeHtml(product.id)}">QUERO!</button>
+      </div>
+    </article>`).join("");
+  grid.querySelectorAll("[data-details]").forEach(button =>
+    button.addEventListener("click", () => openProduct(button.dataset.details)));
+  grid.querySelectorAll("[data-want]").forEach(button =>
+    button.addEventListener("click", () => openProduct(button.dataset.want)));
+}
+function options(values, placeholder) {
+  const list = values?.length ? values : ["Combinar pelo WhatsApp"];
+  return `<option value="">${placeholder}</option>` + list.map(value =>
+    `<option value="${escapeHtml(value)}">${escapeHtml(value === "U" ? "Tamanho único" : value)}</option>`).join("");
+}
+function availableSizes(product) {
+  if (product.availableSizes) return product.availableSizes;
+  if (product.stockBySize) {
+    return Object.entries(product.stockBySize)
+      .filter(([, qty]) => Number(qty) > 0)
+      .map(([size]) => size);
+  }
+  return product.sizes || [];
+}
+function openProduct(id) {
+  const product = products.find(item => item.id === id);
+  if (!product) return;
+  dialogContent.innerHTML = `
+    <article class="detail">
+      ${(product.images?.length ? product.images : [product.image]).map(src => `<img src="${escapeHtml(src)}" alt="${escapeHtml(product.name)}" loading="lazy">`).join("")}
+      <div class="detail__body">
+        <div>
+          <h2>${escapeHtml(product.name)}</h2>
+          <p>Ref.: ${escapeHtml(product.reference || "-")} • ${escapeHtml(product.category || "")}</p>
+        </div>
+        <p>${escapeHtml(product.description || "Tamanhos e cores você combina comigo pelo WhatsApp.")}</p>
+        <div class="option-grid">
+          <label>Tamanho
+            <select id="detailSize" required>${options(availableSizes(product), "Escolher tamanho")}</select>
+          </label>
+          <label>Cor
+            <select id="detailColor">${options(product.colors, "Escolher")}</select>
+          </label>
+          <label>Quantidade
+            <select id="detailQty">${[1,2,3,4,5].map(n => `<option value="${n}">${n}</option>`).join("")}</select>
+          </label>
+        </div>
+        <button class="want-button" id="addToCart" type="button">QUERO! Adicionar à sacola</button>
+        <p class="hint" id="detailHint">Escolha um tamanho para adicionar à sacola. A cor pode ser combinada pelo WhatsApp.</p>
+      </div>
+    </article>`;
+  dialog.showModal();
+  document.querySelector("#addToCart").addEventListener("click", () => {
+    const size = document.querySelector("#detailSize").value;
+    const qty = Number(document.querySelector("#detailQty").value || 1);
+    const stock = product.maxQtyBySize?.[size] ?? product.stockBySize?.[size];
+    if (!size) {
+      document.querySelector("#detailHint").textContent = "Selecione um tamanho antes de adicionar à sacola.";
+      document.querySelector("#detailSize").focus();
+      return;
+    }
+    if (stock !== undefined && qty > Number(stock)) {
+      document.querySelector("#detailHint").textContent = "Essa quantidade não está disponível nesse tamanho. Escolha uma quantidade menor.";
+      return;
+    }
+    addToCart(product, {
+      size,
+      color: document.querySelector("#detailColor").value,
+      qty
+    });
+    dialog.close();
+    openCart();
+  });
+}
+function addToCart(product, selection) {
+  const key = [product.id, selection.size, selection.color].join("|");
+  const existing = cart.find(item => item.key === key);
+  if (existing) existing.qty += selection.qty;
+  else cart.push({ key, productId: product.id, ...selection });
+  saveCart();
+}
+function cartDetailed() {
+  return cart.map(item => ({ ...item, product: products.find(product => product.id === item.productId) }))
+    .filter(item => item.product);
+}
+function renderCart() {
+  const detailed = cartDetailed();
+  const count = detailed.reduce((sum, item) => sum + item.qty, 0);
+  document.querySelector("#cartCount").textContent = count;
+  document.querySelector("#floatingCount").textContent = count;
+  cartEmpty.hidden = detailed.length > 0;
+  cartItems.innerHTML = detailed.map(item => `
+    <article class="cart-item">
+      <img src="${escapeHtml(item.product.image)}" alt="">
+      <div>
+        <h3>${escapeHtml(item.product.name)}</h3>
+        <p>Ref.: ${escapeHtml(item.product.reference || "-")}<br>
+        Tamanho: ${escapeHtml(item.size === "U" ? "Tamanho único" : item.size || "combinar")} • Cor: ${escapeHtml(item.color || "combinar")}<br>
+        Quantidade: ${item.qty}</p>
+      </div>
+      <button class="remove" type="button" data-remove="${escapeHtml(item.key)}">Remover</button>
+    </article>`).join("");
+  cartItems.querySelectorAll("[data-remove]").forEach(button => {
+    button.addEventListener("click", () => {
+      cart = cart.filter(item => item.key !== button.dataset.remove);
+      saveCart();
+    });
+  });
+  const hasWhatsapp = Boolean(String(config.whatsappNumber || "").replace(/\D/g, ""));
+  document.querySelector("#sendWhatsapp").disabled = !detailed.length || !hasWhatsapp;
+  document.querySelector("#whatsappHint").textContent = hasWhatsapp
+    ? "Cores e disponibilidade são confirmadas na conversa."
+    : "Protótipo: falta cadastrar o número de WhatsApp em data/config.js.";
+}
+function openCart() {
+  drawer.classList.add("open");
+  drawer.setAttribute("aria-hidden", "false");
+  scrim.hidden = false;
+}
+function closeCart() {
+  drawer.classList.remove("open");
+  drawer.setAttribute("aria-hidden", "true");
+  scrim.hidden = true;
+}
+function orderMessage() {
+  const name = document.querySelector("#customerName").value.trim();
+  const city = document.querySelector("#customerCity").value.trim();
+  const notes = document.querySelector("#customerNotes").value.trim();
+  const lines = [
+    `Olá! Sou consultora Romance e quero montar minha sacola com estas peças:`,
+    ""
+  ];
+  cartDetailed().forEach((item, index) => {
+    lines.push(`${index + 1}. ${item.product.name} (Ref.: ${item.product.reference || "-"})`);
+    lines.push(`   Tamanho: ${item.size === "U" ? "Tamanho único" : item.size || "combinar"} | Cor: ${item.color || "combinar"} | Qtd.: ${item.qty}`);
+  });
+  lines.push("");
+  if (name) lines.push(`Nome: ${name}`);
+  if (city) lines.push(`Cidade: ${city}`);
+  if (notes) lines.push(`Observações: ${notes}`);
+  lines.push("Pode me confirmar disponibilidade e cores?");
+  return lines.join("\n");
+}
+
+searchInput.addEventListener("input", renderProducts);
+document.querySelector("#closeDialog").addEventListener("click", () => dialog.close());
+document.querySelector("#openCart").addEventListener("click", openCart);
+document.querySelector("#floatingCart").addEventListener("click", openCart);
+document.querySelector("#closeCart").addEventListener("click", closeCart);
+scrim.addEventListener("click", closeCart);
+document.querySelector("#orderForm").addEventListener("submit", event => {
+  event.preventDefault();
+  const number = String(config.whatsappNumber || "").replace(/\D/g, "");
+  if (!number || !cartDetailed().length) return;
+  window.open(`https://wa.me/${number}?text=${encodeURIComponent(orderMessage())}`, "_blank", "noopener");
+});
+
+renderChips();
+renderProducts();
+renderCart();
