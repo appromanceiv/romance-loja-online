@@ -229,9 +229,9 @@ function orderMessage() {
     grouped.get(item.productId).sizes.push(item);
   });
   const total = [...grouped.values()].reduce((sum, group) => sum + group.sizes.reduce((s, item) => s + item.qty, 0), 0);
-  const lines = ["Olá! Sou consultora Romance 💖", "Quero montar minha sacola com estas peças:", ""];
+  const lines = ["🛍️ *Pedido de sacola — Consultora Romance*", ""];
   [...grouped.values()].forEach((group, index) => {
-    lines.push(`*${index + 1}. ${group.product.name}*${group.product.reference ? ` (Ref. ${group.product.reference})` : ""}`);
+    lines.push(`✅ *${index + 1}. ${group.product.name}*${group.product.reference ? ` (Ref. ${group.product.reference})` : ""}`);
     lines.push("   " + group.sizes.map(item => `${item.size === "U" ? "Tamanho único" : item.size}: ${item.qty}`).join("  •  "));
     lines.push("");
   });
@@ -241,7 +241,7 @@ function orderMessage() {
     lines.push(`📝 *Observações:* ${notes}`);
   }
   lines.push("");
-  lines.push("Pode me confirmar a disponibilidade? Obrigada! 😊");
+  
   return lines.join("\n");
 }
 
