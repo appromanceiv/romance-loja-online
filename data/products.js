@@ -200,7 +200,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "",
     "price": null,
-    "image": "assets/products/calcola-abigail/91419_1.jpg",
+    "image": "assets/products/calcola-abigail/91419_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -215,8 +215,8 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/calcola-abigail/91419_1.jpg",
-      "assets/products/calcola-abigail/91419_2.jpg"
+      "assets/products/calcola-abigail/91419_1.svg",
+      "assets/products/calcola-abigail/91419_2.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -255,7 +255,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "",
     "price": null,
-    "image": "assets/products/tanga-fio-duplo-brasileirinha/90501_1.jpg",
+    "image": "assets/products/tanga-fio-duplo-brasileirinha/90501_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -270,18 +270,18 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_1.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_12.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_11.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_10.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_2.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_3.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_4.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_5.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_6.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_7.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_8.jpg",
-      "assets/products/tanga-fio-duplo-brasileirinha/90501_9.jpg"
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_1.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_12.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_11.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_10.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_2.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_3.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_4.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_5.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_6.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_7.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_8.svg",
+      "assets/products/tanga-fio-duplo-brasileirinha/90501_9.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -471,7 +471,7 @@ window.PRODUCTS = [
     "category": "Calcinhas",
     "description": "",
     "price": null,
-    "image": "assets/products/tanga-short-lila/91381_02.jpg",
+    "image": "assets/products/tanga-short-lila/91381_02.svg",
     "availableSizes": [
       "P",
       "M",
@@ -486,10 +486,10 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/tanga-short-lila/91381_02.jpg",
-      "assets/products/tanga-short-lila/91381_04.jpg",
-      "assets/products/tanga-short-lila/91381_01.jpg",
-      "assets/products/tanga-short-lila/91381_03.jpg"
+      "assets/products/tanga-short-lila/91381_02.svg",
+      "assets/products/tanga-short-lila/91381_04.svg",
+      "assets/products/tanga-short-lila/91381_01.svg",
+      "assets/products/tanga-short-lila/91381_03.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -594,7 +594,7 @@ window.PRODUCTS = [
     "category": "Conjuntos",
     "description": "",
     "price": null,
-    "image": "assets/products/conjunto-fio-duplo-yolanda/20943_04.jpg",
+    "image": "assets/products/conjunto-fio-duplo-yolanda/20943_04.svg",
     "availableSizes": [
       "P",
       "M",
@@ -607,10 +607,10 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/conjunto-fio-duplo-yolanda/20943_04.jpg",
-      "assets/products/conjunto-fio-duplo-yolanda/20943_01.jpg",
-      "assets/products/conjunto-fio-duplo-yolanda/20943_03.jpg",
-      "assets/products/conjunto-fio-duplo-yolanda/20943_2.jpg"
+      "assets/products/conjunto-fio-duplo-yolanda/20943_04.svg",
+      "assets/products/conjunto-fio-duplo-yolanda/20943_01.svg",
+      "assets/products/conjunto-fio-duplo-yolanda/20943_03.svg",
+      "assets/products/conjunto-fio-duplo-yolanda/20943_2.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -697,7 +697,7 @@ window.PRODUCTS = [
     "category": "Dormir",
     "description": "",
     "price": null,
-    "image": "assets/products/short-doll-floripa/55139_1.jpg",
+    "image": "assets/products/short-doll-floripa/55139_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -712,8 +712,8 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/short-doll-floripa/55139_1.jpg",
-      "assets/products/short-doll-floripa/55139_2.jpg"
+      "assets/products/short-doll-floripa/55139_1.svg",
+      "assets/products/short-doll-floripa/55139_2.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -725,7 +725,7 @@ window.PRODUCTS = [
     "category": "Dormir",
     "description": "",
     "price": null,
-    "image": "assets/products/short-doll-nayara/55423_1.jpg",
+    "image": "assets/products/short-doll-nayara/55423_1.svg",
     "availableSizes": [
       "P",
       "M"
@@ -736,9 +736,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/short-doll-nayara/55423_1.jpg",
-      "assets/products/short-doll-nayara/55423_2.jpg",
-      "assets/products/short-doll-nayara/55423_3.jpg"
+      "assets/products/short-doll-nayara/55423_1.svg",
+      "assets/products/short-doll-nayara/55423_2.svg",
+      "assets/products/short-doll-nayara/55423_3.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -920,7 +920,7 @@ window.PRODUCTS = [
     "category": "Leggings",
     "description": "",
     "price": null,
-    "image": "assets/products/legging-meia-cinta/66124_1.jpg",
+    "image": "assets/products/legging-meia-cinta/66124_1.svg",
     "availableSizes": [
       "M",
       "G",
@@ -933,13 +933,13 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/legging-meia-cinta/66124_1.jpg",
-      "assets/products/legging-meia-cinta/66124_2.jpg",
-      "assets/products/legging-meia-cinta/66124_3.jpg",
-      "assets/products/legging-meia-cinta/66124_4.jpg",
-      "assets/products/legging-meia-cinta/66124_5.jpg",
-      "assets/products/legging-meia-cinta/66124_6.jpg",
-      "assets/products/legging-meia-cinta/66124_7.jpg"
+      "assets/products/legging-meia-cinta/66124_1.svg",
+      "assets/products/legging-meia-cinta/66124_2.svg",
+      "assets/products/legging-meia-cinta/66124_3.svg",
+      "assets/products/legging-meia-cinta/66124_4.svg",
+      "assets/products/legging-meia-cinta/66124_5.svg",
+      "assets/products/legging-meia-cinta/66124_6.svg",
+      "assets/products/legging-meia-cinta/66124_7.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -951,7 +951,7 @@ window.PRODUCTS = [
     "category": "Leggings",
     "description": "",
     "price": null,
-    "image": "assets/products/legging-sem-costura/72086_1.jpg",
+    "image": "assets/products/legging-sem-costura/72086_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -966,11 +966,11 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/legging-sem-costura/72086_1.jpg",
-      "assets/products/legging-sem-costura/72086_2.jpg",
-      "assets/products/legging-sem-costura/72086_3.jpg",
-      "assets/products/legging-sem-costura/72086_4.jpg",
-      "assets/products/legging-sem-costura/72086_5.jpg"
+      "assets/products/legging-sem-costura/72086_1.svg",
+      "assets/products/legging-sem-costura/72086_2.svg",
+      "assets/products/legging-sem-costura/72086_3.svg",
+      "assets/products/legging-sem-costura/72086_4.svg",
+      "assets/products/legging-sem-costura/72086_5.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1060,7 +1060,7 @@ window.PRODUCTS = [
     "category": "Masculino",
     "description": "",
     "price": null,
-    "image": "assets/products/cueca-boxer-euro-microfibra/35100_1.jpg",
+    "image": "assets/products/cueca-boxer-euro-microfibra/35100_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -1075,15 +1075,15 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/cueca-boxer-euro-microfibra/35100_1.jpg",
-      "assets/products/cueca-boxer-euro-microfibra/35100_10.jpg",
-      "assets/products/cueca-boxer-euro-microfibra/35100_2.jpg",
-      "assets/products/cueca-boxer-euro-microfibra/35100_3.jpg",
-      "assets/products/cueca-boxer-euro-microfibra/35100_5.jpg",
-      "assets/products/cueca-boxer-euro-microfibra/35100_6.jpg",
-      "assets/products/cueca-boxer-euro-microfibra/35100_7.jpg",
-      "assets/products/cueca-boxer-euro-microfibra/35100_8.jpg",
-      "assets/products/cueca-boxer-euro-microfibra/35100_9.jpg"
+      "assets/products/cueca-boxer-euro-microfibra/35100_1.svg",
+      "assets/products/cueca-boxer-euro-microfibra/35100_10.svg",
+      "assets/products/cueca-boxer-euro-microfibra/35100_2.svg",
+      "assets/products/cueca-boxer-euro-microfibra/35100_3.svg",
+      "assets/products/cueca-boxer-euro-microfibra/35100_5.svg",
+      "assets/products/cueca-boxer-euro-microfibra/35100_6.svg",
+      "assets/products/cueca-boxer-euro-microfibra/35100_7.svg",
+      "assets/products/cueca-boxer-euro-microfibra/35100_8.svg",
+      "assets/products/cueca-boxer-euro-microfibra/35100_9.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1188,7 +1188,7 @@ window.PRODUCTS = [
     "category": "Meias",
     "description": "",
     "price": null,
-    "image": "assets/products/meia-compresion-x12/45101_1.jpg",
+    "image": "assets/products/meia-compresion-x12/45101_1.svg",
     "availableSizes": [
       "U"
     ],
@@ -1197,7 +1197,7 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/meia-compresion-x12/45101_1.jpg"
+      "assets/products/meia-compresion-x12/45101_1.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1247,7 +1247,7 @@ window.PRODUCTS = [
     "category": "Shorts e saias",
     "description": "",
     "price": null,
-    "image": "assets/products/short-aloa/73101_1.jpg",
+    "image": "assets/products/short-aloa/73101_1.svg",
     "availableSizes": [
       "M",
       "G",
@@ -1260,9 +1260,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/short-aloa/73101_1.jpg",
-      "assets/products/short-aloa/73101_2.jpg",
-      "assets/products/short-aloa/73101_3.jpg"
+      "assets/products/short-aloa/73101_1.svg",
+      "assets/products/short-aloa/73101_2.svg",
+      "assets/products/short-aloa/73101_3.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1274,7 +1274,7 @@ window.PRODUCTS = [
     "category": "Shorts e saias",
     "description": "",
     "price": null,
-    "image": "assets/products/short-new-zig-raquel/72671_1.jpg",
+    "image": "assets/products/short-new-zig-raquel/72671_1.svg",
     "availableSizes": [
       "M",
       "G"
@@ -1285,11 +1285,11 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/short-new-zig-raquel/72671_1.jpg",
-      "assets/products/short-new-zig-raquel/72671_2.jpg",
-      "assets/products/short-new-zig-raquel/72671_3.jpg",
-      "assets/products/short-new-zig-raquel/72671_4.jpg",
-      "assets/products/short-new-zig-raquel/72671_5.jpg"
+      "assets/products/short-new-zig-raquel/72671_1.svg",
+      "assets/products/short-new-zig-raquel/72671_2.svg",
+      "assets/products/short-new-zig-raquel/72671_3.svg",
+      "assets/products/short-new-zig-raquel/72671_4.svg",
+      "assets/products/short-new-zig-raquel/72671_5.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1301,7 +1301,7 @@ window.PRODUCTS = [
     "category": "Shorts e saias",
     "description": "",
     "price": null,
-    "image": "assets/products/short-saia-valentini/73083_1.jpg",
+    "image": "assets/products/short-saia-valentini/73083_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -1316,12 +1316,12 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/short-saia-valentini/73083_1.jpg",
-      "assets/products/short-saia-valentini/73083_2.jpg",
-      "assets/products/short-saia-valentini/73083_3.jpg",
-      "assets/products/short-saia-valentini/73083_4.jpg",
-      "assets/products/short-saia-valentini/73083_5.jpg",
-      "assets/products/short-saia-valentini/73083_6.jpg"
+      "assets/products/short-saia-valentini/73083_1.svg",
+      "assets/products/short-saia-valentini/73083_2.svg",
+      "assets/products/short-saia-valentini/73083_3.svg",
+      "assets/products/short-saia-valentini/73083_4.svg",
+      "assets/products/short-saia-valentini/73083_5.svg",
+      "assets/products/short-saia-valentini/73083_6.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1333,7 +1333,7 @@ window.PRODUCTS = [
     "category": "Sutiãs e tops",
     "description": "",
     "price": null,
-    "image": "assets/products/sutia-reforcado-ione/80552_1.jpg",
+    "image": "assets/products/sutia-reforcado-ione/80552_1.svg",
     "availableSizes": [
       "G",
       "GG",
@@ -1346,9 +1346,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/sutia-reforcado-ione/80552_1.jpg",
-      "assets/products/sutia-reforcado-ione/80552_2.jpg",
-      "assets/products/sutia-reforcado-ione/80552_3.jpg"
+      "assets/products/sutia-reforcado-ione/80552_1.svg",
+      "assets/products/sutia-reforcado-ione/80552_2.svg",
+      "assets/products/sutia-reforcado-ione/80552_3.svg"
     ],
     "active": true,
     "inactiveReason": ""
