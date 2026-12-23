@@ -74,7 +74,7 @@ function renderProducts() {
   emptyState.hidden = list.length > 0;
   grid.innerHTML = list.map(product => `
     <article class="card">
-      <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" loading="lazy">
+      <button class="card__image" type="button" data-detail="${escapeHtml(product.id)}" aria-label="Ver ${escapeHtml(product.name)}"><img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" loading="lazy"></button>
       <div class="card__body">
         <h3>${escapeHtml(product.name)}</h3>
         <p class="ref">Ref.: ${escapeHtml(product.reference || "-")}</p>

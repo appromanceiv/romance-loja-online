@@ -6,9 +6,9 @@ Catálogo online exclusivo para consultoras Romance escolherem peças para reven
 
 - Grade de produtos responsiva, pensada primeiro para celular.
 - Busca e filtro por categoria.
-- Tela de detalhes com foto, referência, tamanho, cor e quantidade.
+- Tela de detalles con slide de fotos, referencia y cantidades por tamaño con botones +/−.
 - Sacola salva no navegador da clienta.
-- Formulário com nome, cidade e observações.
+- Formulário solo con observações (la consultora se identifica por su WhatsApp).
 - Botão que monta a mensagem completa e abre o WhatsApp.
 - Produtos e configurações separados do código principal.
 
@@ -51,3 +51,15 @@ O script combina as três abas, soma produtos repetidos por tamanho e gera `data
 - Para desativar/reservar um produto, edite `data/product-status.json` e adicione o slug com `"active": false` e o motivo. Depois sincronize Estoque e publique novamente. Também é possível pedir ao Zero: “desativa [produto] porque está reservado”.
 - Para saber quais itens estão ocultos por falta de imagem ou desativados, gere o relatório privado com `python3 tools/catalog_report.py /caminho/relatorio.md`.
 - No detalhe do produto, as fotos funcionam como slide deslizável com o dedo e cada tamanho tem botões + e − para escolher quantidades diferentes do mesmo item.
+
+## Fotos guardadas en el repositorio
+
+Las fotos no se enlazan desde Romance, porque cambian cada semana. Si una
+sincronización nueva trae enlaces externos, ejecutar:
+
+```bash
+python3 tools/localize_photos.py
+```
+
+Descarga las fotos a `assets/products/<producto>/` y actualiza
+`data/photo-overrides.json` y `data/products.js` para usar las copias locales.

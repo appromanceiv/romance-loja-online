@@ -238,3 +238,33 @@ body { overscroll-behavior-y: none; }
   font-weight: 800; box-shadow: var(--shadow); transition: .25s ease; white-space: nowrap;
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* Romance visual identity and floating bag */
+:root { --pink: #e6007e; --pink-dark: #c9006d; }
+body { font-family: Arial, Helvetica, sans-serif; }
+.eyebrow, h1 { white-space: nowrap; }
+.card__image { display: block; width: 100%; padding: 0; border: 0; background: #f3f4f6; cursor: pointer; }
+.card__image img { display: block; }
+.cart-button {
+  left: auto; right: 14px; top: 50%; bottom: auto;
+  width: 58px; height: 58px; transform: translateY(-50%);
+  display: grid; place-items: center; border-radius: 50%;
+  background: var(--pink); color: white; padding: 0;
+  box-shadow: 0 10px 28px rgb(230 0 126 / .35);
+}
+.cart-button svg { width: 27px; height: 27px; }
+.cart-button strong {
+  position: absolute; top: -5px; right: -5px;
+  min-width: 22px; height: 22px; padding: 0 5px;
+  display: grid; place-items: center;
+  background: white; color: var(--pink); border: 2px solid var(--pink);
+  border-radius: 999px; font-size: .78rem;
+}
+main { padding-bottom: 42px; }
+@media (max-width: 700px) {
+  .hero__brand { flex-direction: column; text-align: center; gap: 12px; }
+  .avatar { width: 116px; height: 116px; }
+  .eyebrow { font-size: clamp(.72rem, 3.55vw, .95rem); letter-spacing: .08em; }
+  h1 { font-size: clamp(1.35rem, 6.2vw, 1.9rem); }
+  .cart-button { right: 10px; width: 54px; height: 54px; }
+}
