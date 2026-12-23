@@ -228,19 +228,20 @@ function orderMessage() {
     if (!grouped.has(item.productId)) grouped.set(item.productId, { product: item.product, sizes: [] });
     grouped.get(item.productId).sizes.push(item);
   });
-  const lines = ["Olá! Sou consultora Romance e quero montar minha sacola com estas peças:", ""];
+  const total = [...grouped.values()].reduce((sum, group) => sum + group.sizes.reduce((s, item) => s + item.qty, 0), 0);
+  const lines = ["Olá! Sou consultora Romance 💖", "Quero montar minha sacola com estas peças:", ""];
   [...grouped.values()].forEach((group, index) => {
-    lines.push(`${index + 1}. ${group.product.name} (Ref.: ${group.product.reference || "-"})`);
-    group.sizes.forEach(item => {
-      lines.push(`   ${item.size === "U" ? "Tamanho único" : item.size}: ${item.qty} ${item.qty === 1 ? "peça" : "peças"}`);
-    });
+    lines.push(`*${index + 1}. ${group.product.name}*${group.product.reference ? ` (Ref. ${group.product.reference})` : ""}`);
+    lines.push("   " + group.sizes.map(item => `${item.size === "U" ? "Tamanho único" : item.size}: ${item.qty}`).join("  •  "));
+    lines.push("");
   });
+  lines.push(`*Total: ${total} ${total === 1 ? "peça" : "peças"}*`);
   if (notes) {
     lines.push("");
-    lines.push(`Observações: ${notes}`);
+    lines.push(`📝 *Observações:* ${notes}`);
   }
   lines.push("");
-  lines.push("Pode me confirmar a disponibilidade?");
+  lines.push("Pode me confirmar a disponibilidade? Obrigada! 😊");
   return lines.join("\n");
 }
 
