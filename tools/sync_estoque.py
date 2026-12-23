@@ -52,7 +52,7 @@ def category(name: str) -> str:
 
 
 def read_tab(spreadsheet_id: str, tab: str):
-    params = json.dumps({"spreadsheetId": spreadsheet_id, "range": f"{tab}!A1:G200"})
+    params = json.dumps({"spreadsheetId": spreadsheet_id, "range": f"{tab}!A1:H200"})
     output = subprocess.check_output(
         [
             "/opt/hatch/bin/hatch_gws_cli",
@@ -97,6 +97,9 @@ def main() -> None:
                     "_stock": {size: 0 for size in SIZES},
                 },
             )
+            disponivel = str(row[7]).strip().lower() if len(row) > 7 else ""
+            if disponivel in ("não", "nao", "no"):
+                continue
             for index, size in enumerate(SIZES, start=1):
                 raw = row[index] if index < len(row) else ""
                 try:
