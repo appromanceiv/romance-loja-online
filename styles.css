@@ -190,3 +190,29 @@ body { overscroll-behavior-y: none; }
   .whatsapp-button { min-height: 56px; }
   footer { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
 }
+
+/* Hero banner with prominent logo */
+.hero {
+  padding: 22px clamp(16px, 5vw, 64px);
+  background: radial-gradient(circle at 18% 50%, rgb(233 30 99 / .28), transparent 34%), #09090b;
+}
+.hero__brand { gap: 22px; }
+.avatar {
+  width: 132px; height: 132px; object-fit: cover;
+  border: 3px solid var(--pink); box-shadow: 0 12px 34px rgb(233 30 99 / .35);
+  background: #000;
+}
+.eyebrow { font-size: .95rem; letter-spacing: .14em; color: #ff5c9e; }
+@media (max-width: 700px) {
+  .hero { padding: 18px 16px 20px; }
+  .hero__brand { gap: 16px; align-items: center; }
+  .avatar { width: 112px; height: 112px; border-width: 3px; }
+  .eyebrow { font-size: .86rem; line-height: 1.35; letter-spacing: .1em; }
+  h1 { font-size: 1.72rem; }
+  .hero p:last-child { font-size: .9rem; }
+}
+@media (max-width: 380px) {
+  .avatar { width: 96px; height: 96px; }
+  .eyebrow { font-size: .78rem; }
+  h1 { font-size: 1.5rem; }
+}
