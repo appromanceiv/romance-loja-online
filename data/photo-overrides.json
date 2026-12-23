@@ -377,5 +377,98 @@
       "assets/products/top-reforcado-monara/31060_3.svg"
     ],
     "photos": []
+  },
+  "blusa-das-avessas": {
+    "reference": "66131",
+    "image": "assets/products/blusa-das-avessas/66131_1.svg",
+    "images": [
+      "assets/products/blusa-das-avessas/66131_1.svg",
+      "assets/products/blusa-das-avessas/66131_2.svg"
+    ],
+    "photos": []
+  },
+  "blusa-jamile": {
+    "reference": "40014",
+    "image": "assets/products/blusa-jamile/40014_1.svg",
+    "images": [
+      "assets/products/blusa-jamile/40014_1.svg",
+      "assets/products/blusa-jamile/40014_2.svg",
+      "assets/products/blusa-jamile/40014_3.svg"
+    ],
+    "photos": []
+  },
+  "blusa-valentini": {
+    "reference": "40132",
+    "image": "assets/products/blusa-valentini/40132_1.svg",
+    "images": [
+      "assets/products/blusa-valentini/40132_1.svg",
+      "assets/products/blusa-valentini/40132_2.svg",
+      "assets/products/blusa-valentini/40132_3.svg"
+    ],
+    "photos": []
+  },
+  "camiseta-sport-mi-masc-bulmer": {
+    "reference": "72690",
+    "image": "assets/products/camiseta-sport-mi-masc-bulmer/72690_1.svg",
+    "images": [
+      "assets/products/camiseta-sport-mi-masc-bulmer/72690_1.svg",
+      "assets/products/camiseta-sport-mi-masc-bulmer/72690_2.svg",
+      "assets/products/camiseta-sport-mi-masc-bulmer/72690_3.svg"
+    ],
+    "photos": []
+  },
+  "calcinha-classica-sem-costura": {
+    "reference": "91274",
+    "image": "assets/products/calcinha-classica-sem-costura/91274_1.svg",
+    "images": [
+      "assets/products/calcinha-classica-sem-costura/91274_1.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_2.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_3.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_4.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_5.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_6.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_7.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-duplo-brisa": {
+    "reference": "91148",
+    "image": "assets/products/tanga-fio-duplo-brisa/91148_1.svg",
+    "images": [
+      "assets/products/tanga-fio-duplo-brisa/91148_1.svg",
+      "assets/products/tanga-fio-duplo-brisa/91148_2.svg",
+      "assets/products/tanga-fio-duplo-brisa/91148_3.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-duplo-liz": {
+    "reference": "91471",
+    "image": "assets/products/tanga-fio-duplo-liz/91471_1.svg",
+    "images": [
+      "assets/products/tanga-fio-duplo-liz/91471_1.svg",
+      "assets/products/tanga-fio-duplo-liz/91471_2.svg",
+      "assets/products/tanga-fio-duplo-liz/91471_3.svg"
+    ],
+    "photos": []
+  },
+  "pijama-coffe-in-cup": {
+    "reference": "55509",
+    "image": "assets/products/pijama-coffe-in-cup/55509_1.svg",
+    "images": [
+      "assets/products/pijama-coffe-in-cup/55509_1.svg",
+      "assets/products/pijama-coffe-in-cup/55509_2.svg",
+      "assets/products/pijama-coffe-in-cup/55509_3.svg"
+    ],
+    "photos": []
+  },
+  "sutia-juliana": {
+    "reference": "80553",
+    "image": "assets/products/sutia-juliana/80553_1.svg",
+    "images": [
+      "assets/products/sutia-juliana/80553_1.svg",
+      "assets/products/sutia-juliana/80553_2.svg",
+      "assets/products/sutia-juliana/80553_3.svg"
+    ],
+    "photos": []
   }
 }

@@ -4,11 +4,11 @@ window.PRODUCTS = [
   {
     "id": "blusa-das-avessas",
     "name": "Blusa das Avessas",
-    "reference": "",
+    "reference": "66131",
     "category": "Blusas e camisetas",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-roxo.svg",
+    "image": "assets/products/blusa-das-avessas/66131_1.svg",
     "availableSizes": [
       "M",
       "G"
@@ -18,17 +18,21 @@ window.PRODUCTS = [
       "G": 3
     },
     "colors": [],
+    "images": [
+      "assets/products/blusa-das-avessas/66131_1.svg",
+      "assets/products/blusa-das-avessas/66131_2.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
   {
     "id": "blusa-jamile",
     "name": "Blusa Jamile",
-    "reference": "",
+    "reference": "40014",
     "category": "Blusas e camisetas",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-azul.svg",
+    "image": "assets/products/blusa-jamile/40014_1.svg",
     "availableSizes": [
       "P",
       "G",
@@ -40,17 +44,22 @@ window.PRODUCTS = [
       "GG": 5
     },
     "colors": [],
+    "images": [
+      "assets/products/blusa-jamile/40014_1.svg",
+      "assets/products/blusa-jamile/40014_2.svg",
+      "assets/products/blusa-jamile/40014_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
   {
     "id": "blusa-valentini",
     "name": "Blusa Valentini",
-    "reference": "",
+    "reference": "40132",
     "category": "Blusas e camisetas",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-roxo.svg",
+    "image": "assets/products/blusa-valentini/40132_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -64,6 +73,11 @@ window.PRODUCTS = [
       "GG": 5
     },
     "colors": [],
+    "images": [
+      "assets/products/blusa-valentini/40132_1.svg",
+      "assets/products/blusa-valentini/40132_2.svg",
+      "assets/products/blusa-valentini/40132_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
@@ -123,11 +137,11 @@ window.PRODUCTS = [
   {
     "id": "camiseta-sport-mi-masc-bulmer",
     "name": "Camiseta sport Mi Masc Bulmer",
-    "reference": "",
+    "reference": "72690",
     "category": "Blusas e camisetas",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-roxo.svg",
+    "image": "assets/products/camiseta-sport-mi-masc-bulmer/72690_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -141,17 +155,22 @@ window.PRODUCTS = [
       "GG": 2
     },
     "colors": [],
+    "images": [
+      "assets/products/camiseta-sport-mi-masc-bulmer/72690_1.svg",
+      "assets/products/camiseta-sport-mi-masc-bulmer/72690_2.svg",
+      "assets/products/camiseta-sport-mi-masc-bulmer/72690_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
   {
     "id": "calcinha-classica-sem-costura",
     "name": "Calcinha Clássica Sem Costura",
-    "reference": "",
+    "reference": "91274",
     "category": "Calcinhas",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-roxo.svg",
+    "image": "assets/products/calcinha-classica-sem-costura/91274_1.svg",
     "availableSizes": [
       "G",
       "GG"
@@ -161,6 +180,15 @@ window.PRODUCTS = [
       "GG": 5
     },
     "colors": [],
+    "images": [
+      "assets/products/calcinha-classica-sem-costura/91274_1.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_2.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_3.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_4.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_5.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_6.svg",
+      "assets/products/calcinha-classica-sem-costura/91274_7.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
@@ -289,11 +317,11 @@ window.PRODUCTS = [
   {
     "id": "tanga-fio-duplo-brisa",
     "name": "Tanga Fio Duplo Brisa",
-    "reference": "",
+    "reference": "91148",
     "category": "Calcinhas",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-rosa.svg",
+    "image": "assets/products/tanga-fio-duplo-brisa/91148_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -307,6 +335,11 @@ window.PRODUCTS = [
       "GG": 5
     },
     "colors": [],
+    "images": [
+      "assets/products/tanga-fio-duplo-brisa/91148_1.svg",
+      "assets/products/tanga-fio-duplo-brisa/91148_2.svg",
+      "assets/products/tanga-fio-duplo-brisa/91148_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
@@ -366,11 +399,11 @@ window.PRODUCTS = [
   {
     "id": "tanga-fio-duplo-liz",
     "name": "Tanga Fio Duplo Liz",
-    "reference": "",
+    "reference": "91471",
     "category": "Calcinhas",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-verde.svg",
+    "image": "assets/products/tanga-fio-duplo-liz/91471_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -384,6 +417,11 @@ window.PRODUCTS = [
       "GG": 4
     },
     "colors": [],
+    "images": [
+      "assets/products/tanga-fio-duplo-liz/91471_1.svg",
+      "assets/products/tanga-fio-duplo-liz/91471_2.svg",
+      "assets/products/tanga-fio-duplo-liz/91471_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
@@ -645,11 +683,11 @@ window.PRODUCTS = [
   {
     "id": "pijama-coffe-in-cup",
     "name": "Pijama Coffe In Cup",
-    "reference": "",
+    "reference": "55509",
     "category": "Dormir",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-verde.svg",
+    "image": "assets/products/pijama-coffe-in-cup/55509_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -663,6 +701,11 @@ window.PRODUCTS = [
       "GG": 3
     },
     "colors": [],
+    "images": [
+      "assets/products/pijama-coffe-in-cup/55509_1.svg",
+      "assets/products/pijama-coffe-in-cup/55509_2.svg",
+      "assets/products/pijama-coffe-in-cup/55509_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
@@ -1356,11 +1399,11 @@ window.PRODUCTS = [
   {
     "id": "sutia-juliana",
     "name": "Sutiã Juliana",
-    "reference": "",
+    "reference": "80553",
     "category": "Sutiãs e tops",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-azul.svg",
+    "image": "assets/products/sutia-juliana/80553_1.svg",
     "availableSizes": [
       "M",
       "G",
@@ -1372,6 +1415,11 @@ window.PRODUCTS = [
       "GG": 5
     },
     "colors": [],
+    "images": [
+      "assets/products/sutia-juliana/80553_1.svg",
+      "assets/products/sutia-juliana/80553_2.svg",
+      "assets/products/sutia-juliana/80553_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
