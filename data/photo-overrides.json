@@ -491,5 +491,68 @@
       "assets/products/sutia-claudineia/80032_5.svg"
     ],
     "photos": []
+  },
+  "conjunto-fio-duplo-zuria": {
+    "reference": "20900",
+    "image": "assets/products/conjunto-fio-duplo-zuria/20900_1.svg",
+    "images": [
+      "assets/products/conjunto-fio-duplo-zuria/20900_1.svg",
+      "assets/products/conjunto-fio-duplo-zuria/20900_2.svg",
+      "assets/products/conjunto-fio-duplo-zuria/20900_3.svg"
+    ],
+    "photos": []
+  },
+  "conjunto-nebia": {
+    "reference": "20913",
+    "image": "assets/products/conjunto-nebia/20913_1.svg",
+    "images": [
+      "assets/products/conjunto-nebia/20913_1.svg",
+      "assets/products/conjunto-nebia/20913_2.svg",
+      "assets/products/conjunto-nebia/20913_3.svg",
+      "assets/products/conjunto-nebia/20913_4.svg",
+      "assets/products/conjunto-nebia/20913_5.svg",
+      "assets/products/conjunto-nebia/20913_6.svg"
+    ],
+    "photos": []
+  },
+  "conjunto-fio-duplo-tanizza": {
+    "reference": "20708",
+    "image": "assets/products/conjunto-fio-duplo-tanizza/20708_1.svg",
+    "images": [
+      "assets/products/conjunto-fio-duplo-tanizza/20708_1.svg",
+      "assets/products/conjunto-fio-duplo-tanizza/20708_2.svg",
+      "assets/products/conjunto-fio-duplo-tanizza/20708_3.svg"
+    ],
+    "photos": []
+  },
+  "conjunto-eco-algodon": {
+    "reference": "20951",
+    "image": "assets/products/conjunto-eco-algodon/20951_1.svg",
+    "images": [
+      "assets/products/conjunto-eco-algodon/20951_1.svg",
+      "assets/products/conjunto-eco-algodon/20951_2.svg",
+      "assets/products/conjunto-eco-algodon/20951_3.svg"
+    ],
+    "photos": []
+  },
+  "conjunto-fio-duplo-lediele": {
+    "reference": "21031",
+    "image": "assets/products/conjunto-fio-duplo-lediele/21031_1.svg",
+    "images": [
+      "assets/products/conjunto-fio-duplo-lediele/21031_1.svg",
+      "assets/products/conjunto-fio-duplo-lediele/21031_2.svg",
+      "assets/products/conjunto-fio-duplo-lediele/21031_3.svg"
+    ],
+    "photos": []
+  },
+  "conjunto-fio-duplo-manu": {
+    "reference": "21007",
+    "image": "assets/products/conjunto-fio-duplo-manu/21007_1.svg",
+    "images": [
+      "assets/products/conjunto-fio-duplo-manu/21007_1.svg",
+      "assets/products/conjunto-fio-duplo-manu/21007_2.svg",
+      "assets/products/conjunto-fio-duplo-manu/21007_3.svg"
+    ],
+    "photos": []
   }
 }

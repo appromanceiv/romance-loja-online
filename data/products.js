@@ -584,6 +584,35 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "conjunto-eco-algodon",
+    "name": "Conjunto Eco Algodon",
+    "reference": "20951",
+    "category": "Conjuntos",
+    "description": "",
+    "price": null,
+    "image": "assets/products/conjunto-eco-algodon/20951_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/conjunto-eco-algodon/20951_1.svg",
+      "assets/products/conjunto-eco-algodon/20951_2.svg",
+      "assets/products/conjunto-eco-algodon/20951_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "conjunto-fio-duplo-beatriz",
     "name": "Conjunto Fio duplo beatriz",
     "reference": "",
@@ -622,6 +651,93 @@ window.PRODUCTS = [
       "G": 5
     },
     "colors": [],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "conjunto-fio-duplo-lediele",
+    "name": "Conjunto Fio Duplo Lediele",
+    "reference": "21031",
+    "category": "Conjuntos",
+    "description": "",
+    "price": null,
+    "image": "assets/products/conjunto-fio-duplo-lediele/21031_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/conjunto-fio-duplo-lediele/21031_1.svg",
+      "assets/products/conjunto-fio-duplo-lediele/21031_2.svg",
+      "assets/products/conjunto-fio-duplo-lediele/21031_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "conjunto-fio-duplo-manu",
+    "name": "Conjunto Fio Duplo Manu",
+    "reference": "21007",
+    "category": "Conjuntos",
+    "description": "",
+    "price": null,
+    "image": "assets/products/conjunto-fio-duplo-manu/21007_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/conjunto-fio-duplo-manu/21007_1.svg",
+      "assets/products/conjunto-fio-duplo-manu/21007_2.svg",
+      "assets/products/conjunto-fio-duplo-manu/21007_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "conjunto-fio-duplo-tanizza",
+    "name": "Conjunto Fio Duplo Tanizza",
+    "reference": "20708",
+    "category": "Conjuntos",
+    "description": "",
+    "price": null,
+    "image": "assets/products/conjunto-fio-duplo-tanizza/20708_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/conjunto-fio-duplo-tanizza/20708_1.svg",
+      "assets/products/conjunto-fio-duplo-tanizza/20708_2.svg",
+      "assets/products/conjunto-fio-duplo-tanizza/20708_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
@@ -676,6 +792,67 @@ window.PRODUCTS = [
       "assets/products/conjunto-fio-duplo-zoe/20981_1.svg",
       "assets/products/conjunto-fio-duplo-zoe/20981_2.svg",
       "assets/products/conjunto-fio-duplo-zoe/20981_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "conjunto-fio-duplo-zuria",
+    "name": "Conjunto Fio Duplo Zuria",
+    "reference": "20900",
+    "category": "Conjuntos",
+    "description": "",
+    "price": null,
+    "image": "assets/products/conjunto-fio-duplo-zuria/20900_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/conjunto-fio-duplo-zuria/20900_1.svg",
+      "assets/products/conjunto-fio-duplo-zuria/20900_2.svg",
+      "assets/products/conjunto-fio-duplo-zuria/20900_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "conjunto-nebia",
+    "name": "Conjunto Nebia",
+    "reference": "20913",
+    "category": "Conjuntos",
+    "description": "",
+    "price": null,
+    "image": "assets/products/conjunto-nebia/20913_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/conjunto-nebia/20913_1.svg",
+      "assets/products/conjunto-nebia/20913_2.svg",
+      "assets/products/conjunto-nebia/20913_3.svg",
+      "assets/products/conjunto-nebia/20913_4.svg",
+      "assets/products/conjunto-nebia/20913_5.svg",
+      "assets/products/conjunto-nebia/20913_6.svg"
     ],
     "active": true,
     "inactiveReason": ""
