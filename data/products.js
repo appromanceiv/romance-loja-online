@@ -2582,6 +2582,35 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "jogging-cris",
+    "name": "Jogging Cris",
+    "reference": "72069",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/jogging-cris/72069_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/jogging-cris/72069_1.svg",
+      "assets/products/jogging-cris/72069_2.svg",
+      "assets/products/jogging-cris/72069_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "jogging-jade",
     "name": "Jogging Jade",
     "reference": "72056",
