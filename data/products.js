@@ -2582,35 +2582,6 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
-    "id": "jogging-cris",
-    "name": "Jogging Cris",
-    "reference": "68822",
-    "category": "Outras peças",
-    "description": "",
-    "price": null,
-    "image": "assets/products/jogging-cris/68822_1.svg",
-    "availableSizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ],
-    "maxQtyBySize": {
-      "P": 5,
-      "M": 5,
-      "G": 5,
-      "GG": 5
-    },
-    "colors": [],
-    "images": [
-      "assets/products/jogging-cris/68822_1.svg",
-      "assets/products/jogging-cris/68822_2.svg",
-      "assets/products/jogging-cris/68822_3.svg"
-    ],
-    "active": true,
-    "inactiveReason": ""
-  },
-  {
     "id": "jogging-jade",
     "name": "Jogging Jade",
     "reference": "72056",
@@ -2727,64 +2698,6 @@ window.PRODUCTS = [
       "assets/products/moletom-reversivel-rmc/66797_2.svg",
       "assets/products/moletom-reversivel-rmc/66797_3.svg",
       "assets/products/moletom-reversivel-rmc/66797_5.svg"
-    ],
-    "active": true,
-    "inactiveReason": ""
-  },
-  {
-    "id": "regata-com-bojo-nanda",
-    "name": "Regata Com Bojo Nanda",
-    "reference": "69023",
-    "category": "Outras peças",
-    "description": "",
-    "price": null,
-    "image": "assets/products/regata-com-bojo-nanda/69023_1.svg",
-    "availableSizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ],
-    "maxQtyBySize": {
-      "P": 5,
-      "M": 5,
-      "G": 5,
-      "GG": 5
-    },
-    "colors": [],
-    "images": [
-      "assets/products/regata-com-bojo-nanda/69023_1.svg",
-      "assets/products/regata-com-bojo-nanda/69023_2.svg",
-      "assets/products/regata-com-bojo-nanda/69023_3.svg"
-    ],
-    "active": true,
-    "inactiveReason": ""
-  },
-  {
-    "id": "regata-luri",
-    "name": "Regata Luri",
-    "reference": "69022",
-    "category": "Outras peças",
-    "description": "",
-    "price": null,
-    "image": "assets/products/regata-luri/69022_1.svg",
-    "availableSizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ],
-    "maxQtyBySize": {
-      "P": 5,
-      "M": 5,
-      "G": 5,
-      "GG": 5
-    },
-    "colors": [],
-    "images": [
-      "assets/products/regata-luri/69022_1.svg",
-      "assets/products/regata-luri/69022_2.svg",
-      "assets/products/regata-luri/69022_3.svg"
     ],
     "active": true,
     "inactiveReason": ""
