@@ -913,5 +913,35 @@
       "assets/products/vestido-giulia/68803_3.svg"
     ],
     "photos": []
+  },
+  "conjunto-fio-duplo-beatriz": {
+    "reference": "21018",
+    "image": "assets/products/conjunto-fio-duplo-beatriz/21018_1.svg",
+    "images": [
+      "assets/products/conjunto-fio-duplo-beatriz/21018_1.svg",
+      "assets/products/conjunto-fio-duplo-beatriz/21018_2.svg",
+      "assets/products/conjunto-fio-duplo-beatriz/21018_3.svg"
+    ],
+    "photos": []
+  },
+  "conjunto-fio-duplo-gaia": {
+    "reference": "21039",
+    "image": "assets/products/conjunto-fio-duplo-gaia/21039_1.svg",
+    "images": [
+      "assets/products/conjunto-fio-duplo-gaia/21039_1.svg",
+      "assets/products/conjunto-fio-duplo-gaia/21039_2.svg",
+      "assets/products/conjunto-fio-duplo-gaia/21039_3.svg"
+    ],
+    "photos": []
+  },
+  "legging-elastico-romance": {
+    "reference": "67659",
+    "image": "assets/products/legging-elastico-romance/67659_1.svg",
+    "images": [
+      "assets/products/legging-elastico-romance/67659_1.svg",
+      "assets/products/legging-elastico-romance/67659_2.svg",
+      "assets/products/legging-elastico-romance/67659_3.svg"
+    ],
+    "photos": []
   }
 }

@@ -1036,11 +1036,11 @@ window.PRODUCTS = [
   {
     "id": "conjunto-fio-duplo-beatriz",
     "name": "Conjunto Fio duplo beatriz",
-    "reference": "",
+    "reference": "21018",
     "category": "Conjuntos",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-roxo.svg",
+    "image": "assets/products/conjunto-fio-duplo-beatriz/21018_1.svg",
     "availableSizes": [
       "M",
       "G"
@@ -1050,17 +1050,22 @@ window.PRODUCTS = [
       "G": 5
     },
     "colors": [],
+    "images": [
+      "assets/products/conjunto-fio-duplo-beatriz/21018_1.svg",
+      "assets/products/conjunto-fio-duplo-beatriz/21018_2.svg",
+      "assets/products/conjunto-fio-duplo-beatriz/21018_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
   {
     "id": "conjunto-fio-duplo-gaia",
     "name": "Conjunto Fio Duplo Gaia",
-    "reference": "",
+    "reference": "21039",
     "category": "Conjuntos",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-azul.svg",
+    "image": "assets/products/conjunto-fio-duplo-gaia/21039_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -1072,6 +1077,11 @@ window.PRODUCTS = [
       "G": 5
     },
     "colors": [],
+    "images": [
+      "assets/products/conjunto-fio-duplo-gaia/21039_1.svg",
+      "assets/products/conjunto-fio-duplo-gaia/21039_2.svg",
+      "assets/products/conjunto-fio-duplo-gaia/21039_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
@@ -1623,11 +1633,11 @@ window.PRODUCTS = [
   {
     "id": "legging-elastico-romance",
     "name": "Legging Elástico Romance",
-    "reference": "",
+    "reference": "67659",
     "category": "Leggings",
     "description": "",
     "price": null,
-    "image": "assets/placeholder-rosa.svg",
+    "image": "assets/products/legging-elastico-romance/67659_1.svg",
     "availableSizes": [
       "M",
       "G"
@@ -1637,6 +1647,11 @@ window.PRODUCTS = [
       "G": 5
     },
     "colors": [],
+    "images": [
+      "assets/products/legging-elastico-romance/67659_1.svg",
+      "assets/products/legging-elastico-romance/67659_2.svg",
+      "assets/products/legging-elastico-romance/67659_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
