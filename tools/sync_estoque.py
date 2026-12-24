@@ -15,7 +15,7 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TABS = ["Totais"]
+TABS = ["Totais", "Ajuste"]
 SIZES = ["P", "M", "G", "GG", "EGG", "U"]
 PLACEHOLDERS = [
     "assets/placeholder-rosa.svg",
