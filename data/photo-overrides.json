@@ -786,5 +786,132 @@
       "assets/products/cueca-boxer-dragons-max/35186_4.svg"
     ],
     "photos": []
+  },
+  "regata-power": {
+    "reference": "65866",
+    "image": "assets/products/regata-power/65866_1.svg",
+    "images": [
+      "assets/products/regata-power/65866_1.svg",
+      "assets/products/regata-power/65866_2.svg",
+      "assets/products/regata-power/65866_3.svg",
+      "assets/products/regata-power/65866_4.svg",
+      "assets/products/regata-power/65866_5.svg",
+      "assets/products/regata-power/65866_6.svg",
+      "assets/products/regata-power/65866_7.svg",
+      "assets/products/regata-power/65866_8.svg"
+    ],
+    "photos": []
+  },
+  "regata-com-bojo-nanda": {
+    "reference": "69023",
+    "image": "assets/products/regata-com-bojo-nanda/69023_1.svg",
+    "images": [
+      "assets/products/regata-com-bojo-nanda/69023_1.svg",
+      "assets/products/regata-com-bojo-nanda/69023_2.svg",
+      "assets/products/regata-com-bojo-nanda/69023_3.svg"
+    ],
+    "photos": []
+  },
+  "regata-luri": {
+    "reference": "69022",
+    "image": "assets/products/regata-luri/69022_1.svg",
+    "images": [
+      "assets/products/regata-luri/69022_1.svg",
+      "assets/products/regata-luri/69022_2.svg",
+      "assets/products/regata-luri/69022_3.svg"
+    ],
+    "photos": []
+  },
+  "blusa-julia": {
+    "reference": "69000",
+    "image": "assets/products/blusa-julia/69000_1.svg",
+    "images": [
+      "assets/products/blusa-julia/69000_1.svg",
+      "assets/products/blusa-julia/69000_2.svg",
+      "assets/products/blusa-julia/69000_3.svg"
+    ],
+    "photos": []
+  },
+  "calca-pantacourt-cirre-black": {
+    "reference": "68801",
+    "image": "assets/products/calca-pantacourt-cirre-black/68801_1.svg",
+    "images": [
+      "assets/products/calca-pantacourt-cirre-black/68801_1.svg",
+      "assets/products/calca-pantacourt-cirre-black/68801_2.svg",
+      "assets/products/calca-pantacourt-cirre-black/68801_3.svg"
+    ],
+    "photos": []
+  },
+  "jogging-cris": {
+    "reference": "68822",
+    "image": "assets/products/jogging-cris/68822_1.svg",
+    "images": [
+      "assets/products/jogging-cris/68822_1.svg",
+      "assets/products/jogging-cris/68822_2.svg",
+      "assets/products/jogging-cris/68822_3.svg"
+    ],
+    "photos": []
+  },
+  "calca-wide-leg-roma": {
+    "reference": "68803",
+    "image": "assets/products/calca-wide-leg-roma/68803_1.svg",
+    "images": [
+      "assets/products/calca-wide-leg-roma/68803_1.svg",
+      "assets/products/calca-wide-leg-roma/68803_2.svg",
+      "assets/products/calca-wide-leg-roma/68803_3.svg"
+    ],
+    "photos": []
+  },
+  "legg-mais": {
+    "reference": "66123",
+    "image": "assets/products/legg-mais/66123_1.svg",
+    "images": [
+      "assets/products/legg-mais/66123_1.svg",
+      "assets/products/legg-mais/66123_2.svg",
+      "assets/products/legg-mais/66123_3.svg"
+    ],
+    "photos": []
+  },
+  "short-saia-rmc": {
+    "reference": "72379",
+    "image": "assets/products/short-saia-rmc/72379_1.svg",
+    "images": [
+      "assets/products/short-saia-rmc/72379_1.svg",
+      "assets/products/short-saia-rmc/72379_2.svg",
+      "assets/products/short-saia-rmc/72379_3.svg"
+    ],
+    "photos": []
+  },
+  "short-ciclista-com-bolso": {
+    "reference": "72131",
+    "image": "assets/products/short-ciclista-com-bolso/72131_1.svg",
+    "images": [
+      "assets/products/short-ciclista-com-bolso/72131_1.svg",
+      "assets/products/short-ciclista-com-bolso/72131_2.svg",
+      "assets/products/short-ciclista-com-bolso/72131_3.svg",
+      "assets/products/short-ciclista-com-bolso/72131_4.svg",
+      "assets/products/short-ciclista-com-bolso/72131_5.svg",
+      "assets/products/short-ciclista-com-bolso/72131_6.svg"
+    ],
+    "photos": []
+  },
+  "conjunto-ml-feminino-laura": {
+    "reference": "76073",
+    "image": "assets/products/conjunto-ml-feminino-laura/76073_1.svg",
+    "images": [
+      "assets/products/conjunto-ml-feminino-laura/76073_1.svg",
+      "assets/products/conjunto-ml-feminino-laura/76073_2.svg"
+    ],
+    "photos": []
+  },
+  "vestido-giulia": {
+    "reference": "68803",
+    "image": "assets/products/vestido-giulia/68803_1.svg",
+    "images": [
+      "assets/products/vestido-giulia/68803_1.svg",
+      "assets/products/vestido-giulia/68803_2.svg",
+      "assets/products/vestido-giulia/68803_3.svg"
+    ],
+    "photos": []
   }
 }

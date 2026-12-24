@@ -53,6 +53,35 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "blusa-julia",
+    "name": "Blusa Julia",
+    "reference": "69000",
+    "category": "Blusas e camisetas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/blusa-julia/69000_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/blusa-julia/69000_1.svg",
+      "assets/products/blusa-julia/69000_2.svg",
+      "assets/products/blusa-julia/69000_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "blusa-valentini",
     "name": "Blusa Valentini",
     "reference": "40132",
@@ -1189,6 +1218,34 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "conjunto-ml-feminino-laura",
+    "name": "Conjunto Ml Feminino Laura",
+    "reference": "76073",
+    "category": "Conjuntos",
+    "description": "",
+    "price": null,
+    "image": "assets/products/conjunto-ml-feminino-laura/76073_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/conjunto-ml-feminino-laura/76073_1.svg",
+      "assets/products/conjunto-ml-feminino-laura/76073_2.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "conjunto-nebia",
     "name": "Conjunto Nebia",
     "reference": "20913",
@@ -1347,6 +1404,35 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "calca-pantacourt-cirre-black",
+    "name": "Calca Pantacourt Cirre Black",
+    "reference": "68801",
+    "category": "Leggings",
+    "description": "",
+    "price": null,
+    "image": "assets/products/calca-pantacourt-cirre-black/68801_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/calca-pantacourt-cirre-black/68801_1.svg",
+      "assets/products/calca-pantacourt-cirre-black/68801_2.svg",
+      "assets/products/calca-pantacourt-cirre-black/68801_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "calca-rmc-limited",
     "name": "Calca Rmc Limited",
     "reference": "69024",
@@ -1367,6 +1453,35 @@ window.PRODUCTS = [
       "assets/products/calca-rmc-limited/69024_1.svg",
       "assets/products/calca-rmc-limited/69024_2.svg",
       "assets/products/calca-rmc-limited/69024_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "calca-wide-leg-roma",
+    "name": "Calca Wide Leg Roma",
+    "reference": "68803",
+    "category": "Leggings",
+    "description": "",
+    "price": null,
+    "image": "assets/products/calca-wide-leg-roma/68803_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/calca-wide-leg-roma/68803_1.svg",
+      "assets/products/calca-wide-leg-roma/68803_2.svg",
+      "assets/products/calca-wide-leg-roma/68803_3.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1395,6 +1510,35 @@ window.PRODUCTS = [
       "assets/products/calca-carol/68330_2.svg",
       "assets/products/calca-carol/68330_3.svg",
       "assets/products/calca-carol/68330_4.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "legg-mais",
+    "name": "Legg Mais",
+    "reference": "66123",
+    "category": "Leggings",
+    "description": "",
+    "price": null,
+    "image": "assets/products/legg-mais/66123_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/legg-mais/66123_1.svg",
+      "assets/products/legg-mais/66123_2.svg",
+      "assets/products/legg-mais/66123_3.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1854,6 +1998,156 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "jogging-cris",
+    "name": "Jogging Cris",
+    "reference": "68822",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/jogging-cris/68822_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/jogging-cris/68822_1.svg",
+      "assets/products/jogging-cris/68822_2.svg",
+      "assets/products/jogging-cris/68822_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "regata-com-bojo-nanda",
+    "name": "Regata Com Bojo Nanda",
+    "reference": "69023",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/regata-com-bojo-nanda/69023_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/regata-com-bojo-nanda/69023_1.svg",
+      "assets/products/regata-com-bojo-nanda/69023_2.svg",
+      "assets/products/regata-com-bojo-nanda/69023_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "regata-luri",
+    "name": "Regata Luri",
+    "reference": "69022",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/regata-luri/69022_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/regata-luri/69022_1.svg",
+      "assets/products/regata-luri/69022_2.svg",
+      "assets/products/regata-luri/69022_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "regata-power",
+    "name": "Regata Power",
+    "reference": "65866",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/regata-power/65866_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/regata-power/65866_1.svg",
+      "assets/products/regata-power/65866_2.svg",
+      "assets/products/regata-power/65866_3.svg",
+      "assets/products/regata-power/65866_4.svg",
+      "assets/products/regata-power/65866_5.svg",
+      "assets/products/regata-power/65866_6.svg",
+      "assets/products/regata-power/65866_7.svg",
+      "assets/products/regata-power/65866_8.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "vestido-giulia",
+    "name": "Vestido Giulia",
+    "reference": "68803",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/vestido-giulia/68803_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/vestido-giulia/68803_1.svg",
+      "assets/products/vestido-giulia/68803_2.svg",
+      "assets/products/vestido-giulia/68803_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "short-aloa",
     "name": "Short Aloa",
     "reference": "73101",
@@ -1881,6 +2175,38 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "short-ciclista-com-bolso",
+    "name": "Short Ciclista Com Bolso",
+    "reference": "72131",
+    "category": "Shorts e saias",
+    "description": "",
+    "price": null,
+    "image": "assets/products/short-ciclista-com-bolso/72131_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/short-ciclista-com-bolso/72131_1.svg",
+      "assets/products/short-ciclista-com-bolso/72131_2.svg",
+      "assets/products/short-ciclista-com-bolso/72131_3.svg",
+      "assets/products/short-ciclista-com-bolso/72131_4.svg",
+      "assets/products/short-ciclista-com-bolso/72131_5.svg",
+      "assets/products/short-ciclista-com-bolso/72131_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "short-new-zig-raquel",
     "name": "Short New Zig Raquel",
     "reference": "72671",
@@ -1903,6 +2229,35 @@ window.PRODUCTS = [
       "assets/products/short-new-zig-raquel/72671_3.svg",
       "assets/products/short-new-zig-raquel/72671_4.svg",
       "assets/products/short-new-zig-raquel/72671_5.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "short-saia-rmc",
+    "name": "Short Saia Rmc",
+    "reference": "72379",
+    "category": "Shorts e saias",
+    "description": "",
+    "price": null,
+    "image": "assets/products/short-saia-rmc/72379_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/short-saia-rmc/72379_1.svg",
+      "assets/products/short-saia-rmc/72379_2.svg",
+      "assets/products/short-saia-rmc/72379_3.svg"
     ],
     "active": true,
     "inactiveReason": ""
