@@ -1608,6 +1608,36 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "cueca-boxer-dragons-max",
+    "name": "Cueca Boxer Dragons Max",
+    "reference": "35186",
+    "category": "Masculino",
+    "description": "",
+    "price": null,
+    "image": "assets/products/cueca-boxer-dragons-max/35186_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/cueca-boxer-dragons-max/35186_1.svg",
+      "assets/products/cueca-boxer-dragons-max/35186_2.svg",
+      "assets/products/cueca-boxer-dragons-max/35186_3.svg",
+      "assets/products/cueca-boxer-dragons-max/35186_4.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "cueca-boxer-euro-microfibra",
     "name": "Cueca Boxer Euro Microfibra",
     "reference": "35100",

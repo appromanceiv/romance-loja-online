@@ -775,5 +775,16 @@
       "assets/products/top-conforto-mariana/80414_6.svg"
     ],
     "photos": []
+  },
+  "cueca-boxer-dragons-max": {
+    "reference": "35186",
+    "image": "assets/products/cueca-boxer-dragons-max/35186_1.svg",
+    "images": [
+      "assets/products/cueca-boxer-dragons-max/35186_1.svg",
+      "assets/products/cueca-boxer-dragons-max/35186_2.svg",
+      "assets/products/cueca-boxer-dragons-max/35186_3.svg",
+      "assets/products/cueca-boxer-dragons-max/35186_4.svg"
+    ],
+    "photos": []
   }
 }
