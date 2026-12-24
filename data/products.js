@@ -26,6 +26,35 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "blusa-gola-isadora",
+    "name": "Blusa Gola Isadora",
+    "reference": "40030",
+    "category": "Blusas e camisetas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/blusa-gola-isadora/40030_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/blusa-gola-isadora/40030_1.svg",
+      "assets/products/blusa-gola-isadora/40030_2.svg",
+      "assets/products/blusa-gola-isadora/40030_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "blusa-jamile",
     "name": "Blusa Jamile",
     "reference": "40014",
@@ -335,6 +364,65 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "tanga-essencial",
+    "name": "Tanga Essencial",
+    "reference": "90869",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-essencial/90869_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-essencial/90869_1.svg",
+      "assets/products/tanga-essencial/90869_2.svg",
+      "assets/products/tanga-essencial/90869_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-fio-capitu",
+    "name": "Tanga Fio Capitu",
+    "reference": "91341",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-fio-capitu/91341_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-fio-capitu/91341_1.svg",
+      "assets/products/tanga-fio-capitu/91341_2.svg",
+      "assets/products/tanga-fio-capitu/91341_3.svg",
+      "assets/products/tanga-fio-capitu/91341_4.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "tanga-fio-duplo",
     "name": "Tanga Fio Duplo",
     "reference": "90391",
@@ -486,6 +574,37 @@ window.PRODUCTS = [
       "assets/products/tanga-fio-duplo-jaspe/91431_4.svg",
       "assets/products/tanga-fio-duplo-jaspe/91431_5.svg",
       "assets/products/tanga-fio-duplo-jaspe/91431_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-fio-duplo-jessikinha",
+    "name": "Tanga Fio Duplo Jessikinha",
+    "reference": "91350",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-fio-duplo-jessikinha/91350_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-fio-duplo-jessikinha/91350_1.svg",
+      "assets/products/tanga-fio-duplo-jessikinha/91350_2.svg",
+      "assets/products/tanga-fio-duplo-jessikinha/91350_3.svg",
+      "assets/products/tanga-fio-duplo-jessikinha/91350_4.svg",
+      "assets/products/tanga-fio-duplo-jessikinha/91350_5.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -692,6 +811,35 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "tanga-fio-duplo-thais",
+    "name": "Tanga Fio Duplo Thais",
+    "reference": "91476",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-fio-duplo-thais/91476_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-fio-duplo-thais/91476_1.svg",
+      "assets/products/tanga-fio-duplo-thais/91476_2.svg",
+      "assets/products/tanga-fio-duplo-thais/91476_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "tanga-fio-evidence",
     "name": "Tanga Fio Evidence",
     "reference": "",
@@ -891,6 +1039,38 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "tangao-caroline",
+    "name": "Tangao Caroline",
+    "reference": "91236",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tangao-caroline/91236_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tangao-caroline/91236_1.svg",
+      "assets/products/tangao-caroline/91236_2.svg",
+      "assets/products/tangao-caroline/91236_3.svg",
+      "assets/products/tangao-caroline/91236_4.svg",
+      "assets/products/tangao-caroline/91236_5.svg",
+      "assets/products/tangao-caroline/91236_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "tangao-kaila",
     "name": "Tangao Kaila",
     "reference": "91309",
@@ -951,6 +1131,37 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "tangao-lavinia",
+    "name": "Tangao Lavinia",
+    "reference": "91253",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tangao-lavinia/91253_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tangao-lavinia/91253_1.svg",
+      "assets/products/tangao-lavinia/91253_3.svg",
+      "assets/products/tangao-lavinia/91253_4.svg",
+      "assets/products/tangao-lavinia/91253_5.svg",
+      "assets/products/tangao-lavinia/91253_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "tangao-martine",
     "name": "Tangao Martine",
     "reference": "91456",
@@ -978,6 +1189,63 @@ window.PRODUCTS = [
       "assets/products/tangao-martine/91456_4.svg",
       "assets/products/tangao-martine/91456_5.svg",
       "assets/products/tangao-martine/91456_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tangao-serena",
+    "name": "Tangao Serena",
+    "reference": "91482",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tangao-serena/91482_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tangao-serena/91482_1.svg",
+      "assets/products/tangao-serena/91482_2.svg",
+      "assets/products/tangao-serena/91482_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tangao-yuliana",
+    "name": "Tangao Yuliana",
+    "reference": "91235",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tangao-yuliana/91235_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tangao-yuliana/91235_1.svg",
+      "assets/products/tangao-yuliana/91235_2.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1042,12 +1310,16 @@ window.PRODUCTS = [
     "price": null,
     "image": "assets/products/conjunto-fio-duplo-beatriz/21018_1.svg",
     "availableSizes": [
+      "P",
       "M",
-      "G"
+      "G",
+      "GG"
     ],
     "maxQtyBySize": {
+      "P": 5,
       "M": 5,
-      "G": 5
+      "G": 5,
+      "GG": 5
     },
     "colors": [],
     "images": [
@@ -1228,6 +1500,35 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "conjunto-fio-gaia",
+    "name": "Conjunto Fio Gaia",
+    "reference": "21039",
+    "category": "Conjuntos",
+    "description": "",
+    "price": null,
+    "image": "assets/products/conjunto-fio-gaia/21039_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/conjunto-fio-gaia/21039_1.svg",
+      "assets/products/conjunto-fio-gaia/21039_2.svg",
+      "assets/products/conjunto-fio-gaia/21039_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "conjunto-ml-feminino-laura",
     "name": "Conjunto Ml Feminino Laura",
     "reference": "76073",
@@ -1283,6 +1584,36 @@ window.PRODUCTS = [
       "assets/products/conjunto-nebia/20913_4.svg",
       "assets/products/conjunto-nebia/20913_5.svg",
       "assets/products/conjunto-nebia/20913_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "conjunto-top-fio-duplo-aimee",
+    "name": "Conjunto Top Fio Duplo Aimee",
+    "reference": "20855",
+    "category": "Conjuntos",
+    "description": "",
+    "price": null,
+    "image": "assets/products/conjunto-top-fio-duplo-aimee/20855_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/conjunto-top-fio-duplo-aimee/20855_1.svg",
+      "assets/products/conjunto-top-fio-duplo-aimee/20855_2.svg",
+      "assets/products/conjunto-top-fio-duplo-aimee/20855_3.svg",
+      "assets/products/conjunto-top-fio-duplo-aimee/20855_4.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1394,6 +1725,64 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "calca-blanc-leve",
+    "name": "Calca Blanc Leve",
+    "reference": "69012",
+    "category": "Leggings",
+    "description": "",
+    "price": null,
+    "image": "assets/products/calca-blanc-leve/69012_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/calca-blanc-leve/69012_1.svg",
+      "assets/products/calca-blanc-leve/69012_2.svg",
+      "assets/products/calca-blanc-leve/69012_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "calca-flare-rmc",
+    "name": "Calca Flare Rmc",
+    "reference": "72061",
+    "category": "Leggings",
+    "description": "",
+    "price": null,
+    "image": "assets/products/calca-flare-rmc/72061_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/calca-flare-rmc/72061_1.svg",
+      "assets/products/calca-flare-rmc/72061_2.svg",
+      "assets/products/calca-flare-rmc/72061_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "calca-moletinho-rmc",
     "name": "Calca Moletinho RMC",
     "reference": "",
@@ -1438,6 +1827,35 @@ window.PRODUCTS = [
       "assets/products/calca-pantacourt-cirre-black/68801_1.svg",
       "assets/products/calca-pantacourt-cirre-black/68801_2.svg",
       "assets/products/calca-pantacourt-cirre-black/68801_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "calca-rmc-essentials",
+    "name": "Calca Rmc Essentials",
+    "reference": "69015",
+    "category": "Leggings",
+    "description": "",
+    "price": null,
+    "image": "assets/products/calca-rmc-essentials/69015_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/calca-rmc-essentials/69015_1.svg",
+      "assets/products/calca-rmc-essentials/69015_2.svg",
+      "assets/products/calca-rmc-essentials/69015_3.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1631,6 +2049,35 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "legging-cos-franzido-rmc",
+    "name": "Legging Cos Franzido Rmc",
+    "reference": "72059",
+    "category": "Leggings",
+    "description": "",
+    "price": null,
+    "image": "assets/products/legging-cos-franzido-rmc/72059_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/legging-cos-franzido-rmc/72059_1.svg",
+      "assets/products/legging-cos-franzido-rmc/72059_2.svg",
+      "assets/products/legging-cos-franzido-rmc/72059_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "legging-elastico-romance",
     "name": "Legging Elástico Romance",
     "reference": "67659",
@@ -1639,12 +2086,16 @@ window.PRODUCTS = [
     "price": null,
     "image": "assets/products/legging-elastico-romance/67659_1.svg",
     "availableSizes": [
+      "P",
       "M",
-      "G"
+      "G",
+      "GG"
     ],
     "maxQtyBySize": {
+      "P": 5,
       "M": 5,
-      "G": 5
+      "G": 5,
+      "GG": 5
     },
     "colors": [],
     "images": [
@@ -1738,6 +2189,91 @@ window.PRODUCTS = [
       "assets/products/legging-trancador-rmc/72060_1.svg",
       "assets/products/legging-trancador-rmc/72060_2.svg",
       "assets/products/legging-trancador-rmc/72060_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "bermuda-camaleao",
+    "name": "Bermuda Camaleao",
+    "reference": "66756",
+    "category": "Masculino",
+    "description": "",
+    "price": null,
+    "image": "assets/products/bermuda-camaleao/66756_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/bermuda-camaleao/66756_1.svg",
+      "assets/products/bermuda-camaleao/66756_2.svg",
+      "assets/products/bermuda-camaleao/66756_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "bermuda-fitness-kim",
+    "name": "Bermuda Fitness Kim",
+    "reference": "66558",
+    "category": "Masculino",
+    "description": "",
+    "price": null,
+    "image": "assets/products/bermuda-fitness-kim/66558_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/bermuda-fitness-kim/66558_1.svg",
+      "assets/products/bermuda-fitness-kim/66558_2.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "bermuda-jeans-original",
+    "name": "Bermuda Jeans Original",
+    "reference": "66220",
+    "category": "Masculino",
+    "description": "",
+    "price": null,
+    "image": "assets/products/bermuda-jeans-original/66220_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/bermuda-jeans-original/66220_1.svg",
+      "assets/products/bermuda-jeans-original/66220_2.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -2013,6 +2549,39 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "capri-com-listras",
+    "name": "Capri Com Listras",
+    "reference": "67286",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/capri-com-listras/67286_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/capri-com-listras/67286_1.svg",
+      "assets/products/capri-com-listras/67286_2.svg",
+      "assets/products/capri-com-listras/67286_3.svg",
+      "assets/products/capri-com-listras/67286_4.svg",
+      "assets/products/capri-com-listras/67286_5.svg",
+      "assets/products/capri-com-listras/67286_6.svg",
+      "assets/products/capri-com-listras/67286_7.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "jogging-cris",
     "name": "Jogging Cris",
     "reference": "68822",
@@ -2037,6 +2606,127 @@ window.PRODUCTS = [
       "assets/products/jogging-cris/68822_1.svg",
       "assets/products/jogging-cris/68822_2.svg",
       "assets/products/jogging-cris/68822_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "jogging-jade",
+    "name": "Jogging Jade",
+    "reference": "72056",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/jogging-jade/72056_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/jogging-jade/72056_1.svg",
+      "assets/products/jogging-jade/72056_2.svg",
+      "assets/products/jogging-jade/72056_3.svg",
+      "assets/products/jogging-jade/72056_4.svg",
+      "assets/products/jogging-jade/72056_5.svg",
+      "assets/products/jogging-jade/72056_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "macaquinho-so-love",
+    "name": "Macaquinho So Love",
+    "reference": "66260",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/macaquinho-so-love/66260_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/macaquinho-so-love/66260_1.svg",
+      "assets/products/macaquinho-so-love/66260_2.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "moletom-mescla-colors",
+    "name": "Moletom Mescla Colors",
+    "reference": "67682",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/moletom-mescla-colors/67682_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/moletom-mescla-colors/67682_1.svg",
+      "assets/products/moletom-mescla-colors/67682_2.svg",
+      "assets/products/moletom-mescla-colors/67682_3.svg",
+      "assets/products/moletom-mescla-colors/67682_4.svg",
+      "assets/products/moletom-mescla-colors/67682_5.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "moletom-reversivel-rmc",
+    "name": "Moletom Reversivel Rmc",
+    "reference": "66797",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/moletom-reversivel-rmc/66797_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/moletom-reversivel-rmc/66797_1.svg",
+      "assets/products/moletom-reversivel-rmc/66797_2.svg",
+      "assets/products/moletom-reversivel-rmc/66797_3.svg",
+      "assets/products/moletom-reversivel-rmc/66797_5.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -2129,6 +2819,34 @@ window.PRODUCTS = [
       "assets/products/regata-power/65866_6.svg",
       "assets/products/regata-power/65866_7.svg",
       "assets/products/regata-power/65866_8.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "vestido-fruits-infanto-juvenil",
+    "name": "Vestido Fruits Infanto Juvenil",
+    "reference": "67045",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/vestido-fruits-infanto-juvenil/67045_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/vestido-fruits-infanto-juvenil/67045_1.svg",
+      "assets/products/vestido-fruits-infanto-juvenil/67045_2.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -2230,12 +2948,16 @@ window.PRODUCTS = [
     "price": null,
     "image": "assets/products/short-new-zig-raquel/72671_1.svg",
     "availableSizes": [
+      "P",
       "M",
-      "G"
+      "G",
+      "GG"
     ],
     "maxQtyBySize": {
+      "P": 5,
       "M": 5,
-      "G": 3
+      "G": 5,
+      "GG": 5
     },
     "colors": [],
     "images": [
@@ -2310,6 +3032,38 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "sutia-brasileirinha",
+    "name": "Sutia Brasileirinha",
+    "reference": "80478",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/sutia-brasileirinha/80478_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/sutia-brasileirinha/80478_1.svg",
+      "assets/products/sutia-brasileirinha/80478_2.svg",
+      "assets/products/sutia-brasileirinha/80478_3.svg",
+      "assets/products/sutia-brasileirinha/80478_4.svg",
+      "assets/products/sutia-brasileirinha/80478_5.svg",
+      "assets/products/sutia-brasileirinha/80478_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "sutia-claudineia",
     "name": "Sutia Claudineia",
     "reference": "80032",
@@ -2336,6 +3090,67 @@ window.PRODUCTS = [
       "assets/products/sutia-claudineia/80032_3.svg",
       "assets/products/sutia-claudineia/80032_4.svg",
       "assets/products/sutia-claudineia/80032_5.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "sutia-conforto-betina",
+    "name": "Sutia Conforto Betina",
+    "reference": "80476",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/sutia-conforto-betina/80476_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/sutia-conforto-betina/80476_1.svg",
+      "assets/products/sutia-conforto-betina/80476_2.svg",
+      "assets/products/sutia-conforto-betina/80476_3.svg",
+      "assets/products/sutia-conforto-betina/80476_4.svg",
+      "assets/products/sutia-conforto-betina/80476_5.svg",
+      "assets/products/sutia-conforto-betina/80476_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "sutia-conforto-laura",
+    "name": "Sutia Conforto Laura",
+    "reference": "80545",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/sutia-conforto-laura/80545_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/sutia-conforto-laura/80545_1.svg",
+      "assets/products/sutia-conforto-laura/80545_2.svg",
+      "assets/products/sutia-conforto-laura/80545_3.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -2369,6 +3184,36 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "sutia-plus-size-carla",
+    "name": "Sutia Plus Size Carla",
+    "reference": "80421",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/sutia-plus-size-carla/80421_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/sutia-plus-size-carla/80421_1.svg",
+      "assets/products/sutia-plus-size-carla/80421_2.svg",
+      "assets/products/sutia-plus-size-carla/80421_3.svg",
+      "assets/products/sutia-plus-size-carla/80421_4.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "sutia-reforcado-ione",
     "name": "Sutia Reforçado Ione",
     "reference": "80552",
@@ -2391,6 +3236,35 @@ window.PRODUCTS = [
       "assets/products/sutia-reforcado-ione/80552_1.svg",
       "assets/products/sutia-reforcado-ione/80552_2.svg",
       "assets/products/sutia-reforcado-ione/80552_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "sutia-sustentacao-melinde",
+    "name": "Sutia Sustentacao Melinde",
+    "reference": "80361",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/sutia-sustentacao-melinde/80361_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/sutia-sustentacao-melinde/80361_1.svg",
+      "assets/products/sutia-sustentacao-melinde/80361_2.svg",
+      "assets/products/sutia-sustentacao-melinde/80361_3.svg"
     ],
     "active": true,
     "inactiveReason": ""

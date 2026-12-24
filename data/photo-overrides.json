@@ -943,5 +943,316 @@
       "assets/products/legging-elastico-romance/67659_3.svg"
     ],
     "photos": []
+  },
+  "bermuda-camaleao": {
+    "reference": "66756",
+    "image": "assets/products/bermuda-camaleao/66756_1.svg",
+    "images": [
+      "assets/products/bermuda-camaleao/66756_1.svg",
+      "assets/products/bermuda-camaleao/66756_2.svg",
+      "assets/products/bermuda-camaleao/66756_3.svg"
+    ],
+    "photos": []
+  },
+  "bermuda-fitness-kim": {
+    "reference": "66558",
+    "image": "assets/products/bermuda-fitness-kim/66558_1.svg",
+    "images": [
+      "assets/products/bermuda-fitness-kim/66558_1.svg",
+      "assets/products/bermuda-fitness-kim/66558_2.svg"
+    ],
+    "photos": []
+  },
+  "bermuda-jeans-original": {
+    "reference": "66220",
+    "image": "assets/products/bermuda-jeans-original/66220_1.svg",
+    "images": [
+      "assets/products/bermuda-jeans-original/66220_1.svg",
+      "assets/products/bermuda-jeans-original/66220_2.svg"
+    ],
+    "photos": []
+  },
+  "blusa-gola-isadora": {
+    "reference": "40030",
+    "image": "assets/products/blusa-gola-isadora/40030_1.svg",
+    "images": [
+      "assets/products/blusa-gola-isadora/40030_1.svg",
+      "assets/products/blusa-gola-isadora/40030_2.svg",
+      "assets/products/blusa-gola-isadora/40030_3.svg"
+    ],
+    "photos": []
+  },
+  "jogging-jade": {
+    "reference": "72056",
+    "image": "assets/products/jogging-jade/72056_1.svg",
+    "images": [
+      "assets/products/jogging-jade/72056_1.svg",
+      "assets/products/jogging-jade/72056_2.svg",
+      "assets/products/jogging-jade/72056_3.svg",
+      "assets/products/jogging-jade/72056_4.svg",
+      "assets/products/jogging-jade/72056_5.svg",
+      "assets/products/jogging-jade/72056_6.svg"
+    ],
+    "photos": []
+  },
+  "calca-blanc-leve": {
+    "reference": "69012",
+    "image": "assets/products/calca-blanc-leve/69012_1.svg",
+    "images": [
+      "assets/products/calca-blanc-leve/69012_1.svg",
+      "assets/products/calca-blanc-leve/69012_2.svg",
+      "assets/products/calca-blanc-leve/69012_3.svg"
+    ],
+    "photos": []
+  },
+  "calca-flare-rmc": {
+    "reference": "72061",
+    "image": "assets/products/calca-flare-rmc/72061_1.svg",
+    "images": [
+      "assets/products/calca-flare-rmc/72061_1.svg",
+      "assets/products/calca-flare-rmc/72061_2.svg",
+      "assets/products/calca-flare-rmc/72061_3.svg"
+    ],
+    "photos": []
+  },
+  "calca-rmc-essentials": {
+    "reference": "69015",
+    "image": "assets/products/calca-rmc-essentials/69015_1.svg",
+    "images": [
+      "assets/products/calca-rmc-essentials/69015_1.svg",
+      "assets/products/calca-rmc-essentials/69015_2.svg",
+      "assets/products/calca-rmc-essentials/69015_3.svg"
+    ],
+    "photos": []
+  },
+  "moletom-mescla-colors": {
+    "reference": "67682",
+    "image": "assets/products/moletom-mescla-colors/67682_1.svg",
+    "images": [
+      "assets/products/moletom-mescla-colors/67682_1.svg",
+      "assets/products/moletom-mescla-colors/67682_2.svg",
+      "assets/products/moletom-mescla-colors/67682_3.svg",
+      "assets/products/moletom-mescla-colors/67682_4.svg",
+      "assets/products/moletom-mescla-colors/67682_5.svg"
+    ],
+    "photos": []
+  },
+  "moletom-reversivel-rmc": {
+    "reference": "66797",
+    "image": "assets/products/moletom-reversivel-rmc/66797_1.svg",
+    "images": [
+      "assets/products/moletom-reversivel-rmc/66797_1.svg",
+      "assets/products/moletom-reversivel-rmc/66797_2.svg",
+      "assets/products/moletom-reversivel-rmc/66797_3.svg",
+      "assets/products/moletom-reversivel-rmc/66797_5.svg"
+    ],
+    "photos": []
+  },
+  "conjunto-top-fio-duplo-aimee": {
+    "reference": "20855",
+    "image": "assets/products/conjunto-top-fio-duplo-aimee/20855_1.svg",
+    "images": [
+      "assets/products/conjunto-top-fio-duplo-aimee/20855_1.svg",
+      "assets/products/conjunto-top-fio-duplo-aimee/20855_2.svg",
+      "assets/products/conjunto-top-fio-duplo-aimee/20855_3.svg",
+      "assets/products/conjunto-top-fio-duplo-aimee/20855_4.svg"
+    ],
+    "photos": []
+  },
+  "conjunto-fio-gaia": {
+    "reference": "21039",
+    "image": "assets/products/conjunto-fio-gaia/21039_1.svg",
+    "images": [
+      "assets/products/conjunto-fio-gaia/21039_1.svg",
+      "assets/products/conjunto-fio-gaia/21039_2.svg",
+      "assets/products/conjunto-fio-gaia/21039_3.svg"
+    ],
+    "photos": []
+  },
+  "vestido-fruits-infanto-juvenil": {
+    "reference": "67045",
+    "image": "assets/products/vestido-fruits-infanto-juvenil/67045_1.svg",
+    "images": [
+      "assets/products/vestido-fruits-infanto-juvenil/67045_1.svg",
+      "assets/products/vestido-fruits-infanto-juvenil/67045_2.svg"
+    ],
+    "photos": []
+  },
+  "capri-com-listras": {
+    "reference": "67286",
+    "image": "assets/products/capri-com-listras/67286_1.svg",
+    "images": [
+      "assets/products/capri-com-listras/67286_1.svg",
+      "assets/products/capri-com-listras/67286_2.svg",
+      "assets/products/capri-com-listras/67286_3.svg",
+      "assets/products/capri-com-listras/67286_4.svg",
+      "assets/products/capri-com-listras/67286_5.svg",
+      "assets/products/capri-com-listras/67286_6.svg",
+      "assets/products/capri-com-listras/67286_7.svg"
+    ],
+    "photos": []
+  },
+  "legging-cos-franzido-rmc": {
+    "reference": "72059",
+    "image": "assets/products/legging-cos-franzido-rmc/72059_1.svg",
+    "images": [
+      "assets/products/legging-cos-franzido-rmc/72059_1.svg",
+      "assets/products/legging-cos-franzido-rmc/72059_2.svg",
+      "assets/products/legging-cos-franzido-rmc/72059_3.svg"
+    ],
+    "photos": []
+  },
+  "macaquinho-so-love": {
+    "reference": "66260",
+    "image": "assets/products/macaquinho-so-love/66260_1.svg",
+    "images": [
+      "assets/products/macaquinho-so-love/66260_1.svg",
+      "assets/products/macaquinho-so-love/66260_2.svg"
+    ],
+    "photos": []
+  },
+  "sutia-sustentacao-melinde": {
+    "reference": "80361",
+    "image": "assets/products/sutia-sustentacao-melinde/80361_1.svg",
+    "images": [
+      "assets/products/sutia-sustentacao-melinde/80361_1.svg",
+      "assets/products/sutia-sustentacao-melinde/80361_2.svg",
+      "assets/products/sutia-sustentacao-melinde/80361_3.svg"
+    ],
+    "photos": []
+  },
+  "sutia-brasileirinha": {
+    "reference": "80478",
+    "image": "assets/products/sutia-brasileirinha/80478_1.svg",
+    "images": [
+      "assets/products/sutia-brasileirinha/80478_1.svg",
+      "assets/products/sutia-brasileirinha/80478_2.svg",
+      "assets/products/sutia-brasileirinha/80478_3.svg",
+      "assets/products/sutia-brasileirinha/80478_4.svg",
+      "assets/products/sutia-brasileirinha/80478_5.svg",
+      "assets/products/sutia-brasileirinha/80478_6.svg"
+    ],
+    "photos": []
+  },
+  "sutia-plus-size-carla": {
+    "reference": "80421",
+    "image": "assets/products/sutia-plus-size-carla/80421_1.svg",
+    "images": [
+      "assets/products/sutia-plus-size-carla/80421_1.svg",
+      "assets/products/sutia-plus-size-carla/80421_2.svg",
+      "assets/products/sutia-plus-size-carla/80421_3.svg",
+      "assets/products/sutia-plus-size-carla/80421_4.svg"
+    ],
+    "photos": []
+  },
+  "sutia-conforto-laura": {
+    "reference": "80545",
+    "image": "assets/products/sutia-conforto-laura/80545_1.svg",
+    "images": [
+      "assets/products/sutia-conforto-laura/80545_1.svg",
+      "assets/products/sutia-conforto-laura/80545_2.svg",
+      "assets/products/sutia-conforto-laura/80545_3.svg"
+    ],
+    "photos": []
+  },
+  "sutia-conforto-betina": {
+    "reference": "80476",
+    "image": "assets/products/sutia-conforto-betina/80476_1.svg",
+    "images": [
+      "assets/products/sutia-conforto-betina/80476_1.svg",
+      "assets/products/sutia-conforto-betina/80476_2.svg",
+      "assets/products/sutia-conforto-betina/80476_3.svg",
+      "assets/products/sutia-conforto-betina/80476_4.svg",
+      "assets/products/sutia-conforto-betina/80476_5.svg",
+      "assets/products/sutia-conforto-betina/80476_6.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-duplo-thais": {
+    "reference": "91476",
+    "image": "assets/products/tanga-fio-duplo-thais/91476_1.svg",
+    "images": [
+      "assets/products/tanga-fio-duplo-thais/91476_1.svg",
+      "assets/products/tanga-fio-duplo-thais/91476_2.svg",
+      "assets/products/tanga-fio-duplo-thais/91476_3.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-duplo-jessikinha": {
+    "reference": "91350",
+    "image": "assets/products/tanga-fio-duplo-jessikinha/91350_1.svg",
+    "images": [
+      "assets/products/tanga-fio-duplo-jessikinha/91350_1.svg",
+      "assets/products/tanga-fio-duplo-jessikinha/91350_2.svg",
+      "assets/products/tanga-fio-duplo-jessikinha/91350_3.svg",
+      "assets/products/tanga-fio-duplo-jessikinha/91350_4.svg",
+      "assets/products/tanga-fio-duplo-jessikinha/91350_5.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-capitu": {
+    "reference": "91341",
+    "image": "assets/products/tanga-fio-capitu/91341_1.svg",
+    "images": [
+      "assets/products/tanga-fio-capitu/91341_1.svg",
+      "assets/products/tanga-fio-capitu/91341_2.svg",
+      "assets/products/tanga-fio-capitu/91341_3.svg",
+      "assets/products/tanga-fio-capitu/91341_4.svg"
+    ],
+    "photos": []
+  },
+  "tangao-caroline": {
+    "reference": "91236",
+    "image": "assets/products/tangao-caroline/91236_1.svg",
+    "images": [
+      "assets/products/tangao-caroline/91236_1.svg",
+      "assets/products/tangao-caroline/91236_2.svg",
+      "assets/products/tangao-caroline/91236_3.svg",
+      "assets/products/tangao-caroline/91236_4.svg",
+      "assets/products/tangao-caroline/91236_5.svg",
+      "assets/products/tangao-caroline/91236_6.svg"
+    ],
+    "photos": []
+  },
+  "tangao-yuliana": {
+    "reference": "91235",
+    "image": "assets/products/tangao-yuliana/91235_1.svg",
+    "images": [
+      "assets/products/tangao-yuliana/91235_1.svg",
+      "assets/products/tangao-yuliana/91235_2.svg"
+    ],
+    "photos": []
+  },
+  "tangao-lavinia": {
+    "reference": "91253",
+    "image": "assets/products/tangao-lavinia/91253_1.svg",
+    "images": [
+      "assets/products/tangao-lavinia/91253_1.svg",
+      "assets/products/tangao-lavinia/91253_3.svg",
+      "assets/products/tangao-lavinia/91253_4.svg",
+      "assets/products/tangao-lavinia/91253_5.svg",
+      "assets/products/tangao-lavinia/91253_6.svg"
+    ],
+    "photos": []
+  },
+  "tanga-essencial": {
+    "reference": "90869",
+    "image": "assets/products/tanga-essencial/90869_1.svg",
+    "images": [
+      "assets/products/tanga-essencial/90869_1.svg",
+      "assets/products/tanga-essencial/90869_2.svg",
+      "assets/products/tanga-essencial/90869_3.svg"
+    ],
+    "photos": []
+  },
+  "tangao-serena": {
+    "reference": "91482",
+    "image": "assets/products/tangao-serena/91482_1.svg",
+    "images": [
+      "assets/products/tangao-serena/91482_1.svg",
+      "assets/products/tangao-serena/91482_2.svg",
+      "assets/products/tangao-serena/91482_3.svg"
+    ],
+    "photos": []
   }
 }
