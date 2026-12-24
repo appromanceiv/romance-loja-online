@@ -797,35 +797,6 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
-    "id": "conjunto-fio-duplo-zuria",
-    "name": "Conjunto Fio Duplo Zuria",
-    "reference": "20900",
-    "category": "Conjuntos",
-    "description": "",
-    "price": null,
-    "image": "assets/products/conjunto-fio-duplo-zuria/20900_1.svg",
-    "availableSizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ],
-    "maxQtyBySize": {
-      "P": 5,
-      "M": 5,
-      "G": 5,
-      "GG": 5
-    },
-    "colors": [],
-    "images": [
-      "assets/products/conjunto-fio-duplo-zuria/20900_1.svg",
-      "assets/products/conjunto-fio-duplo-zuria/20900_2.svg",
-      "assets/products/conjunto-fio-duplo-zuria/20900_3.svg"
-    ],
-    "active": true,
-    "inactiveReason": ""
-  },
-  {
     "id": "conjunto-nebia",
     "name": "Conjunto Nebia",
     "reference": "20913",
