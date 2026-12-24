@@ -70,7 +70,7 @@ function filteredProducts() {
 }
 function renderProducts() {
   const list = filteredProducts();
-  resultCount.textContent = `${list.length} ${list.length === 1 ? "peça" : "peças"}`;
+  resultCount.textContent = `${list.length} ${list.length === 1 ? "item disponível" : "itens disponíveis"}`;
   emptyState.hidden = list.length > 0;
   grid.innerHTML = list.map(product => `
     <article class="card">
