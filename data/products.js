@@ -1805,11 +1805,11 @@ window.PRODUCTS = [
   {
     "id": "calca-pantacourt-cirre-black",
     "name": "Calca Pantacourt Cirre Black",
-    "reference": "68801",
+    "reference": "66953",
     "category": "Leggings",
     "description": "",
     "price": null,
-    "image": "assets/products/calca-pantacourt-cirre-black/68801_1.svg",
+    "image": "assets/products/calca-pantacourt-cirre-black/66953_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -1824,9 +1824,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/calca-pantacourt-cirre-black/68801_1.svg",
-      "assets/products/calca-pantacourt-cirre-black/68801_2.svg",
-      "assets/products/calca-pantacourt-cirre-black/68801_3.svg"
+      "assets/products/calca-pantacourt-cirre-black/66953_1.svg",
+      "assets/products/calca-pantacourt-cirre-black/66953_2.svg",
+      "assets/products/calca-pantacourt-cirre-black/66953_4.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1888,11 +1888,11 @@ window.PRODUCTS = [
   {
     "id": "calca-wide-leg-roma",
     "name": "Calca Wide Leg Roma",
-    "reference": "68803",
+    "reference": "69071",
     "category": "Leggings",
     "description": "",
     "price": null,
-    "image": "assets/products/calca-wide-leg-roma/68803_1.svg",
+    "image": "assets/products/calca-wide-leg-roma/69071_1.svg",
     "availableSizes": [
       "P",
       "M",
@@ -1907,9 +1907,9 @@ window.PRODUCTS = [
     },
     "colors": [],
     "images": [
-      "assets/products/calca-wide-leg-roma/68803_1.svg",
-      "assets/products/calca-wide-leg-roma/68803_2.svg",
-      "assets/products/calca-wide-leg-roma/68803_3.svg"
+      "assets/products/calca-wide-leg-roma/69071_1.svg",
+      "assets/products/calca-wide-leg-roma/69071_2.svg",
+      "assets/products/calca-wide-leg-roma/69071_3.svg"
     ],
     "active": true,
     "inactiveReason": ""
