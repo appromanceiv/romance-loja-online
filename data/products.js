@@ -1341,6 +1341,65 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "sutia-claudineia",
+    "name": "Sutia Claudineia",
+    "reference": "80032",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/sutia-claudineia/80032_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/sutia-claudineia/80032_1.svg",
+      "assets/products/sutia-claudineia/80032_2.svg",
+      "assets/products/sutia-claudineia/80032_3.svg",
+      "assets/products/sutia-claudineia/80032_4.svg",
+      "assets/products/sutia-claudineia/80032_5.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "sutia-irene",
+    "name": "Sutia Irene",
+    "reference": "80196",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/sutia-irene/80196_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/sutia-irene/80196_1.svg",
+      "assets/products/sutia-irene/80196_2.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "sutia-reforcado-ione",
     "name": "Sutia Reforçado Ione",
     "reference": "80552",

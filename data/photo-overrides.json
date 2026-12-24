@@ -470,5 +470,26 @@
       "assets/products/sutia-juliana/80553_3.svg"
     ],
     "photos": []
+  },
+  "sutia-irene": {
+    "reference": "80196",
+    "image": "assets/products/sutia-irene/80196_1.svg",
+    "images": [
+      "assets/products/sutia-irene/80196_1.svg",
+      "assets/products/sutia-irene/80196_2.svg"
+    ],
+    "photos": []
+  },
+  "sutia-claudineia": {
+    "reference": "80032",
+    "image": "assets/products/sutia-claudineia/80032_1.svg",
+    "images": [
+      "assets/products/sutia-claudineia/80032_1.svg",
+      "assets/products/sutia-claudineia/80032_2.svg",
+      "assets/products/sutia-claudineia/80032_3.svg",
+      "assets/products/sutia-claudineia/80032_4.svg",
+      "assets/products/sutia-claudineia/80032_5.svg"
+    ],
+    "photos": []
   }
 }
