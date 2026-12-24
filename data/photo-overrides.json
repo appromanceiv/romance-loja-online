@@ -709,5 +709,71 @@
       "assets/products/tanga-juliete/91167_3.svg"
     ],
     "photos": []
+  },
+  "top-talita": {
+    "reference": "80419",
+    "image": "assets/products/top-talita/80419_1.svg",
+    "images": [
+      "assets/products/top-talita/80419_1.svg",
+      "assets/products/top-talita/80419_2.svg",
+      "assets/products/top-talita/80419_3.svg",
+      "assets/products/top-talita/80419_4.svg",
+      "assets/products/top-talita/80419_5.svg",
+      "assets/products/top-talita/80419_6.svg"
+    ],
+    "photos": []
+  },
+  "top-milena": {
+    "reference": "31006",
+    "image": "assets/products/top-milena/31006_1.svg",
+    "images": [
+      "assets/products/top-milena/31006_1.svg",
+      "assets/products/top-milena/31006_2.svg",
+      "assets/products/top-milena/31006_3.svg",
+      "assets/products/top-milena/31006_4.svg",
+      "assets/products/top-milena/31006_5.svg",
+      "assets/products/top-milena/31006_6.svg"
+    ],
+    "photos": []
+  },
+  "top-faixa-glee": {
+    "reference": "80319",
+    "image": "assets/products/top-faixa-glee/80319_1.svg",
+    "images": [
+      "assets/products/top-faixa-glee/80319_1.svg",
+      "assets/products/top-faixa-glee/80319_2.svg",
+      "assets/products/top-faixa-glee/80319_3.svg",
+      "assets/products/top-faixa-glee/80319_4.svg",
+      "assets/products/top-faixa-glee/80319_5.svg",
+      "assets/products/top-faixa-glee/80319_6.svg"
+    ],
+    "photos": []
+  },
+  "top-cropped-mumbai": {
+    "reference": "80373",
+    "image": "assets/products/top-cropped-mumbai/80373_1.svg",
+    "images": [
+      "assets/products/top-cropped-mumbai/80373_1.svg",
+      "assets/products/top-cropped-mumbai/80373_2.svg",
+      "assets/products/top-cropped-mumbai/80373_3.svg",
+      "assets/products/top-cropped-mumbai/80373_4.svg",
+      "assets/products/top-cropped-mumbai/80373_5.svg",
+      "assets/products/top-cropped-mumbai/80373_6.svg",
+      "assets/products/top-cropped-mumbai/80373_7.svg"
+    ],
+    "photos": []
+  },
+  "top-conforto-mariana": {
+    "reference": "80414",
+    "image": "assets/products/top-conforto-mariana/80414_1.svg",
+    "images": [
+      "assets/products/top-conforto-mariana/80414_1.svg",
+      "assets/products/top-conforto-mariana/80414_2.svg",
+      "assets/products/top-conforto-mariana/80414_3.svg",
+      "assets/products/top-conforto-mariana/80414_4.svg",
+      "assets/products/top-conforto-mariana/80414_5.svg",
+      "assets/products/top-conforto-mariana/80414_6.svg"
+    ],
+    "photos": []
   }
 }

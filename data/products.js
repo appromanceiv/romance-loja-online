@@ -2023,6 +2023,71 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "top-conforto-mariana",
+    "name": "Top Conforto Mariana",
+    "reference": "80414",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/top-conforto-mariana/80414_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/top-conforto-mariana/80414_1.svg",
+      "assets/products/top-conforto-mariana/80414_2.svg",
+      "assets/products/top-conforto-mariana/80414_3.svg",
+      "assets/products/top-conforto-mariana/80414_4.svg",
+      "assets/products/top-conforto-mariana/80414_5.svg",
+      "assets/products/top-conforto-mariana/80414_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "top-cropped-mumbai",
+    "name": "Top Cropped Mumbai",
+    "reference": "80373",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/top-cropped-mumbai/80373_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/top-cropped-mumbai/80373_1.svg",
+      "assets/products/top-cropped-mumbai/80373_2.svg",
+      "assets/products/top-cropped-mumbai/80373_3.svg",
+      "assets/products/top-cropped-mumbai/80373_4.svg",
+      "assets/products/top-cropped-mumbai/80373_5.svg",
+      "assets/products/top-cropped-mumbai/80373_6.svg",
+      "assets/products/top-cropped-mumbai/80373_7.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "top-daia",
     "name": "Top Daia",
     "reference": "68841",
@@ -2049,6 +2114,38 @@ window.PRODUCTS = [
       "assets/products/top-daia/68841_3.svg",
       "assets/products/top-daia/68841_4.svg",
       "assets/products/top-daia/68841_5.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "top-faixa-glee",
+    "name": "Top Faixa Glee",
+    "reference": "80319",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/top-faixa-glee/80319_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/top-faixa-glee/80319_1.svg",
+      "assets/products/top-faixa-glee/80319_2.svg",
+      "assets/products/top-faixa-glee/80319_3.svg",
+      "assets/products/top-faixa-glee/80319_4.svg",
+      "assets/products/top-faixa-glee/80319_5.svg",
+      "assets/products/top-faixa-glee/80319_6.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -2083,6 +2180,38 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "top-milena",
+    "name": "Top Milena",
+    "reference": "31006",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/top-milena/31006_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/top-milena/31006_1.svg",
+      "assets/products/top-milena/31006_2.svg",
+      "assets/products/top-milena/31006_3.svg",
+      "assets/products/top-milena/31006_4.svg",
+      "assets/products/top-milena/31006_5.svg",
+      "assets/products/top-milena/31006_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "top-reforcado-monara",
     "name": "Top Reforçado Monara",
     "reference": "31060",
@@ -2105,6 +2234,38 @@ window.PRODUCTS = [
       "assets/products/top-reforcado-monara/31060_1.svg",
       "assets/products/top-reforcado-monara/31060_2.svg",
       "assets/products/top-reforcado-monara/31060_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "top-talita",
+    "name": "Top Talita",
+    "reference": "80419",
+    "category": "Sutiãs e tops",
+    "description": "",
+    "price": null,
+    "image": "assets/products/top-talita/80419_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/top-talita/80419_1.svg",
+      "assets/products/top-talita/80419_2.svg",
+      "assets/products/top-talita/80419_3.svg",
+      "assets/products/top-talita/80419_4.svg",
+      "assets/products/top-talita/80419_5.svg",
+      "assets/products/top-talita/80419_6.svg"
     ],
     "active": true,
     "inactiveReason": ""
