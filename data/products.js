@@ -277,6 +277,63 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "tanga-cos-yolanda",
+    "name": "Tanga Cos Yolanda",
+    "reference": "91251",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-cos-yolanda/91251_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-cos-yolanda/91251_1.svg",
+      "assets/products/tanga-cos-yolanda/91251_2.svg",
+      "assets/products/tanga-cos-yolanda/91251_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-fio-duplo",
+    "name": "Tanga Fio Duplo",
+    "reference": "90391",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-fio-duplo/90391_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-fio-duplo/90391_1.svg",
+      "assets/products/tanga-fio-duplo/90391_2.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "tanga-fio-duplo-brasileirinha",
     "name": "Tanga Fio Duplo Brasileirinha",
     "reference": "90501",
@@ -339,6 +396,97 @@ window.PRODUCTS = [
       "assets/products/tanga-fio-duplo-brisa/91148_1.svg",
       "assets/products/tanga-fio-duplo-brisa/91148_2.svg",
       "assets/products/tanga-fio-duplo-brisa/91148_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-fio-duplo-comfy",
+    "name": "Tanga Fio Duplo Comfy",
+    "reference": "91469",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-fio-duplo-comfy/91469_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-fio-duplo-comfy/91469_1.svg",
+      "assets/products/tanga-fio-duplo-comfy/91469_2.svg",
+      "assets/products/tanga-fio-duplo-comfy/91469_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-fio-duplo-jaspe",
+    "name": "Tanga Fio Duplo Jaspe",
+    "reference": "91431",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-fio-duplo-jaspe/91431_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-fio-duplo-jaspe/91431_1.svg",
+      "assets/products/tanga-fio-duplo-jaspe/91431_2.svg",
+      "assets/products/tanga-fio-duplo-jaspe/91431_3.svg",
+      "assets/products/tanga-fio-duplo-jaspe/91431_4.svg",
+      "assets/products/tanga-fio-duplo-jaspe/91431_5.svg",
+      "assets/products/tanga-fio-duplo-jaspe/91431_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-fio-duplo-juliane",
+    "name": "Tanga Fio Duplo Juliane",
+    "reference": "91370",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-fio-duplo-juliane/91370_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-fio-duplo-juliane/91370_1.svg",
+      "assets/products/tanga-fio-duplo-juliane/91370_2.svg",
+      "assets/products/tanga-fio-duplo-juliane/91370_3.svg",
+      "assets/products/tanga-fio-duplo-juliane/91370_4.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -426,6 +574,65 @@ window.PRODUCTS = [
     "inactiveReason": ""
   },
   {
+    "id": "tanga-fio-duplo-morgana",
+    "name": "Tanga Fio Duplo Morgana",
+    "reference": "91373",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-fio-duplo-morgana/91373_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-fio-duplo-morgana/91373_1.svg",
+      "assets/products/tanga-fio-duplo-morgana/91373_2.svg",
+      "assets/products/tanga-fio-duplo-morgana/91373_3.svg",
+      "assets/products/tanga-fio-duplo-morgana/91373_4.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-fio-duplo-naiane",
+    "name": "Tanga Fio Duplo Naiane",
+    "reference": "91509",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-fio-duplo-naiane/91509_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-fio-duplo-naiane/91509_1.svg",
+      "assets/products/tanga-fio-duplo-naiane/91509_2.svg",
+      "assets/products/tanga-fio-duplo-naiane/91509_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
     "id": "tanga-fio-duplo-poesia",
     "name": "Tanga Fio Duplo Poesia",
     "reference": "91426",
@@ -476,6 +683,128 @@ window.PRODUCTS = [
       "GG": 5
     },
     "colors": [],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-fio-scarlett",
+    "name": "Tanga Fio Scarlett",
+    "reference": "91240",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-fio-scarlett/91240_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-fio-scarlett/91240_1.svg",
+      "assets/products/tanga-fio-scarlett/91240_2.svg",
+      "assets/products/tanga-fio-scarlett/91240_3.svg",
+      "assets/products/tanga-fio-scarlett/91240_4.svg",
+      "assets/products/tanga-fio-scarlett/91240_5.svg",
+      "assets/products/tanga-fio-scarlett/91240_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-jessikinha",
+    "name": "Tanga Jessikinha",
+    "reference": "90859",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-jessikinha/90859_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-jessikinha/90859_1.svg",
+      "assets/products/tanga-jessikinha/90859_2.svg",
+      "assets/products/tanga-jessikinha/90859_3.svg",
+      "assets/products/tanga-jessikinha/90859_4.svg",
+      "assets/products/tanga-jessikinha/90859_5.svg",
+      "assets/products/tanga-jessikinha/90859_6.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-juliete",
+    "name": "Tanga Juliete",
+    "reference": "91167",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-juliete/91167_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-juliete/91167_1.svg",
+      "assets/products/tanga-juliete/91167_2.svg",
+      "assets/products/tanga-juliete/91167_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tanga-lotus",
+    "name": "Tanga Lotus",
+    "reference": "91477",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tanga-lotus/91477_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tanga-lotus/91477_1.svg",
+      "assets/products/tanga-lotus/91477_2.svg",
+      "assets/products/tanga-lotus/91477_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },
@@ -557,6 +886,69 @@ window.PRODUCTS = [
       "assets/products/tangao-kaila/91309_1.svg",
       "assets/products/tangao-kaila/91309_2.svg",
       "assets/products/tangao-kaila/91309_3.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tangao-lary",
+    "name": "Tangao Lary",
+    "reference": "91100",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tangao-lary/91100_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tangao-lary/91100_1.svg",
+      "assets/products/tangao-lary/91100_2.svg",
+      "assets/products/tangao-lary/91100_3.svg",
+      "assets/products/tangao-lary/91100_4.svg",
+      "assets/products/tangao-lary/91100_5.svg"
+    ],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "tangao-martine",
+    "name": "Tangao Martine",
+    "reference": "91456",
+    "category": "Calcinhas",
+    "description": "",
+    "price": null,
+    "image": "assets/products/tangao-martine/91456_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/tangao-martine/91456_1.svg",
+      "assets/products/tangao-martine/91456_2.svg",
+      "assets/products/tangao-martine/91456_3.svg",
+      "assets/products/tangao-martine/91456_4.svg",
+      "assets/products/tangao-martine/91456_5.svg",
+      "assets/products/tangao-martine/91456_6.svg"
     ],
     "active": true,
     "inactiveReason": ""
@@ -1399,6 +1791,35 @@ window.PRODUCTS = [
       "G": 1
     },
     "colors": [],
+    "active": true,
+    "inactiveReason": ""
+  },
+  {
+    "id": "brasileirinha-algodao",
+    "name": "Brasileirinha Algodao",
+    "reference": "91282",
+    "category": "Outras peças",
+    "description": "",
+    "price": null,
+    "image": "assets/products/brasileirinha-algodao/91282_1.svg",
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "maxQtyBySize": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+    },
+    "colors": [],
+    "images": [
+      "assets/products/brasileirinha-algodao/91282_1.svg",
+      "assets/products/brasileirinha-algodao/91282_2.svg",
+      "assets/products/brasileirinha-algodao/91282_3.svg"
+    ],
     "active": true,
     "inactiveReason": ""
   },

@@ -554,5 +554,160 @@
       "assets/products/conjunto-fio-duplo-manu/21007_3.svg"
     ],
     "photos": []
+  },
+  "tanga-fio-duplo-naiane": {
+    "reference": "91509",
+    "image": "assets/products/tanga-fio-duplo-naiane/91509_1.svg",
+    "images": [
+      "assets/products/tanga-fio-duplo-naiane/91509_1.svg",
+      "assets/products/tanga-fio-duplo-naiane/91509_2.svg",
+      "assets/products/tanga-fio-duplo-naiane/91509_3.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-scarlett": {
+    "reference": "91240",
+    "image": "assets/products/tanga-fio-scarlett/91240_1.svg",
+    "images": [
+      "assets/products/tanga-fio-scarlett/91240_1.svg",
+      "assets/products/tanga-fio-scarlett/91240_2.svg",
+      "assets/products/tanga-fio-scarlett/91240_3.svg",
+      "assets/products/tanga-fio-scarlett/91240_4.svg",
+      "assets/products/tanga-fio-scarlett/91240_5.svg",
+      "assets/products/tanga-fio-scarlett/91240_6.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-duplo-jaspe": {
+    "reference": "91431",
+    "image": "assets/products/tanga-fio-duplo-jaspe/91431_1.svg",
+    "images": [
+      "assets/products/tanga-fio-duplo-jaspe/91431_1.svg",
+      "assets/products/tanga-fio-duplo-jaspe/91431_2.svg",
+      "assets/products/tanga-fio-duplo-jaspe/91431_3.svg",
+      "assets/products/tanga-fio-duplo-jaspe/91431_4.svg",
+      "assets/products/tanga-fio-duplo-jaspe/91431_5.svg",
+      "assets/products/tanga-fio-duplo-jaspe/91431_6.svg"
+    ],
+    "photos": []
+  },
+  "brasileirinha-algodao": {
+    "reference": "91282",
+    "image": "assets/products/brasileirinha-algodao/91282_1.svg",
+    "images": [
+      "assets/products/brasileirinha-algodao/91282_1.svg",
+      "assets/products/brasileirinha-algodao/91282_2.svg",
+      "assets/products/brasileirinha-algodao/91282_3.svg"
+    ],
+    "photos": []
+  },
+  "tanga-jessikinha": {
+    "reference": "90859",
+    "image": "assets/products/tanga-jessikinha/90859_1.svg",
+    "images": [
+      "assets/products/tanga-jessikinha/90859_1.svg",
+      "assets/products/tanga-jessikinha/90859_2.svg",
+      "assets/products/tanga-jessikinha/90859_3.svg",
+      "assets/products/tanga-jessikinha/90859_4.svg",
+      "assets/products/tanga-jessikinha/90859_5.svg",
+      "assets/products/tanga-jessikinha/90859_6.svg"
+    ],
+    "photos": []
+  },
+  "tanga-lotus": {
+    "reference": "91477",
+    "image": "assets/products/tanga-lotus/91477_1.svg",
+    "images": [
+      "assets/products/tanga-lotus/91477_1.svg",
+      "assets/products/tanga-lotus/91477_2.svg",
+      "assets/products/tanga-lotus/91477_3.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-duplo-juliane": {
+    "reference": "91370",
+    "image": "assets/products/tanga-fio-duplo-juliane/91370_1.svg",
+    "images": [
+      "assets/products/tanga-fio-duplo-juliane/91370_1.svg",
+      "assets/products/tanga-fio-duplo-juliane/91370_2.svg",
+      "assets/products/tanga-fio-duplo-juliane/91370_3.svg",
+      "assets/products/tanga-fio-duplo-juliane/91370_4.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-duplo": {
+    "reference": "90391",
+    "image": "assets/products/tanga-fio-duplo/90391_1.svg",
+    "images": [
+      "assets/products/tanga-fio-duplo/90391_1.svg",
+      "assets/products/tanga-fio-duplo/90391_2.svg"
+    ],
+    "photos": []
+  },
+  "tangao-martine": {
+    "reference": "91456",
+    "image": "assets/products/tangao-martine/91456_1.svg",
+    "images": [
+      "assets/products/tangao-martine/91456_1.svg",
+      "assets/products/tangao-martine/91456_2.svg",
+      "assets/products/tangao-martine/91456_3.svg",
+      "assets/products/tangao-martine/91456_4.svg",
+      "assets/products/tangao-martine/91456_5.svg",
+      "assets/products/tangao-martine/91456_6.svg"
+    ],
+    "photos": []
+  },
+  "tanga-cos-yolanda": {
+    "reference": "91251",
+    "image": "assets/products/tanga-cos-yolanda/91251_1.svg",
+    "images": [
+      "assets/products/tanga-cos-yolanda/91251_1.svg",
+      "assets/products/tanga-cos-yolanda/91251_2.svg",
+      "assets/products/tanga-cos-yolanda/91251_3.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-duplo-morgana": {
+    "reference": "91373",
+    "image": "assets/products/tanga-fio-duplo-morgana/91373_1.svg",
+    "images": [
+      "assets/products/tanga-fio-duplo-morgana/91373_1.svg",
+      "assets/products/tanga-fio-duplo-morgana/91373_2.svg",
+      "assets/products/tanga-fio-duplo-morgana/91373_3.svg",
+      "assets/products/tanga-fio-duplo-morgana/91373_4.svg"
+    ],
+    "photos": []
+  },
+  "tangao-lary": {
+    "reference": "91100",
+    "image": "assets/products/tangao-lary/91100_1.svg",
+    "images": [
+      "assets/products/tangao-lary/91100_1.svg",
+      "assets/products/tangao-lary/91100_2.svg",
+      "assets/products/tangao-lary/91100_3.svg",
+      "assets/products/tangao-lary/91100_4.svg",
+      "assets/products/tangao-lary/91100_5.svg"
+    ],
+    "photos": []
+  },
+  "tanga-fio-duplo-comfy": {
+    "reference": "91469",
+    "image": "assets/products/tanga-fio-duplo-comfy/91469_1.svg",
+    "images": [
+      "assets/products/tanga-fio-duplo-comfy/91469_1.svg",
+      "assets/products/tanga-fio-duplo-comfy/91469_2.svg",
+      "assets/products/tanga-fio-duplo-comfy/91469_3.svg"
+    ],
+    "photos": []
+  },
+  "tanga-juliete": {
+    "reference": "91167",
+    "image": "assets/products/tanga-juliete/91167_1.svg",
+    "images": [
+      "assets/products/tanga-juliete/91167_1.svg",
+      "assets/products/tanga-juliete/91167_2.svg",
+      "assets/products/tanga-juliete/91167_3.svg"
+    ],
+    "photos": []
   }
 }
